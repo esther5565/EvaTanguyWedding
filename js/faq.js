@@ -566,9 +566,9 @@ const FAQ = [
       {
         q: { en: "Is a gift expected?", es: "¿Es necesario hacer un regalo?", fr: "Un cadeau est-il attendu ?" },
         a: {
-          en: "[Tell guests whether gifts are expected or entirely optional.]",
-          es: "[Cuenta a los invitados si se espera un regalo o si es totalmente opcional.]",
-          fr: "[Dites aux invités si un cadeau est attendu ou entièrement facultatif.]",
+          en: "Your presence is the greatest gift we could ask for. We know that some of you will be travelling from far away, and the time, effort and expense of joining us already mean so much.\nIf you’d like to give us something, any contribution to our honeymoon fund, including a cash gift on the day, will be received with heartfelt gratitude. There is absolutely no obligation. The most important thing for us is to share this special day with you!",
+          es: "Vuestra presencia es el mejor regalo que podríamos recibir. Sabemos que algunos venís de muy lejos y valoramos muchísimo el tiempo, el esfuerzo y los gastos que supone acompañarnos.\nSi os apetece hacernos un regalo, agradeceremos de corazón cualquier aportación a nuestra luna de miel, también en efectivo el día de la boda. No es en absoluto una obligación. ¡Lo más importante para nosotros es compartir este día tan especial con vosotros!",
+          fr: "Votre présence est le plus beau cadeau que nous puissions recevoir. Nous savons que certains d’entre vous viennent de loin, et le temps, les efforts et les frais que cela représente nous touchent énormément.\nSi vous souhaitez nous offrir quelque chose, toute contribution à notre cagnotte de voyage de noces, y compris en espèces le jour du mariage, sera accueillie avec beaucoup de gratitude. Ce n’est en aucun cas une obligation. Le plus important pour nous est de partager cette journée si spéciale avec vous !",
         },
       },
       {
