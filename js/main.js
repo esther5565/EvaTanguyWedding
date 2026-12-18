@@ -4,6 +4,7 @@
   const WEDDING_VENUE = {
     address: "Finca Mas Batlle, Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Spain",
     maps: "https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8",
+    latitude: 41.963970, longitude: 2.845548, timezone: "Europe/Madrid",
   };
   const $ = id => document.getElementById(id);
   const body = document.body, page = body.dataset.page, KEY = "wedding-guest";
@@ -497,7 +498,10 @@
       });
     }
 
+    let stopWeather = () => {};
     function show(id) {
+      stopWeather();
+      stopWeather = () => {};
       const tp = topics.find(x => x.id === id) || topics[0];
       tabs.querySelectorAll("[role=tab]").forEach(b => {
         const on = b.dataset.id === tp.id;
@@ -530,6 +534,9 @@
           a.append(list);
         }
         if (hasStays) renderStayGroups(a, it.stayGroups);
+        if (it.weather && typeof renderWeddingWeather === "function" && typeof WEDDING !== "undefined") {
+          stopWeather = renderWeddingWeather(a, lang, WEDDING, WEDDING_VENUE);
+        }
         if (fold) {
           const summary = document.createElement("summary"), preview = document.createElement("span");
           preview.className = "faq-fold-preview";

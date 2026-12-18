@@ -10,6 +10,7 @@
      title, time and body (body supports the same links as answers).
    - Optional stayGroups: multilingual group titles and property cards. Each card
      has a price, rating, phone, address, description, distance and booking/review links.
+   - Optional weather: true displays the date-specific forecast and seasonal averages.
    - Anything in [square brackets] below is a PLACEHOLDER: replace it with your answer.
    - Optional: show a question only to some invitations, with the program keys
      from guests.js:      programs: ["full"],
@@ -479,12 +480,13 @@ const FAQ = [
         },
       },
       {
-        q: { en: "What if it rains?", es: "¿Y si llueve?", fr: "Et s’il pleut ?" },
+        q: { en: "How is the weather?", es: "¿Qué tiempo hará?", fr: "Quel temps fera-t-il ?" },
         a: {
-          en: "[Add your weather plan and what guests should bring.]",
-          es: "[Añade vuestro plan en caso de lluvia y qué deben llevar los invitados.]",
-          fr: "[Ajoutez votre plan en cas de pluie et ce que les invités doivent prévoir.]",
+          en: "We’re hoping for a beautiful late-September day in Girona! Weather permitting, we plan to celebrate part of our wedding outdoors at Mas Batlle. If the rain joins us, don’t worry — the venue has an indoor space where we can continue the celebrations in comfort. We recommend bringing a light layer for the evening.",
+          es: "¡Esperamos disfrutar de un precioso día de finales de septiembre en Girona! Si el tiempo acompaña, celebraremos parte de nuestra boda al aire libre en Mas Batlle. Si nos acompaña la lluvia, no os preocupéis: la finca cuenta con un espacio interior donde podremos seguir celebrando cómodamente. Os recomendamos llevar una prenda ligera de abrigo para la noche.",
+          fr: "Nous espérons profiter d’une belle journée de fin septembre à Girona ! Si le temps le permet, une partie de notre mariage se déroulera en plein air à Mas Batlle. Si la pluie s’invite, pas d’inquiétude : le domaine dispose d’un espace intérieur où nous pourrons poursuivre les festivités confortablement. Nous vous conseillons de prévoir une veste légère pour la soirée.",
         },
+        weather: true,
       },
     ],
   },
