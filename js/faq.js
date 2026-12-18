@@ -6,6 +6,7 @@
    - Questions are shown in CAPITALS automatically: write them normally.
    - Answers: a new line starts a new paragraph. For a link write
        [text shown](https://example.com)
+   - {{RSVP_DEADLINE}} inserts the shared RSVP deadline from settings.js (or the translated pending-date note).
    - Optional routes: an array of expandable travel plans, each with a multilingual
      title, time and body (body supports the same links as answers).
    - Optional stayGroups: multilingual group titles and property cards. Each card
@@ -497,9 +498,9 @@ const FAQ = [
       {
         q: { en: "Can you cater for dietary needs and allergies?", es: "¿Pueden adaptar el menú a dietas y alergias?", fr: "Pouvez-vous adapter le menu aux régimes et allergies ?" },
         a: {
-          en: "[Add how guests should tell you about dietary needs or allergies, and by when.]",
-          es: "[Añade cómo deben comunicar los invitados sus dietas o alergias, y hasta cuándo.]",
-          fr: "[Ajoutez comment les invités doivent signaler régimes ou allergies, et avant quelle date.]",
+          en: "We’ve already been in touch about dietary requirements and allergies, so we should have the information you shared with us. If you have any doubts or need to update anything, please message Eva or Tanguy directly before the RSVP deadline{{RSVP_DEADLINE}}, so we can make sure the caterer has the correct information.",
+          es: "Ya nos hemos puesto en contacto con vosotros para conocer vuestras necesidades alimentarias y alergias, así que deberíamos tener la información que nos facilitasteis. Si tenéis alguna duda o necesitáis actualizar algún dato, escribid directamente a Eva o Tanguy antes de la fecha límite de confirmación de asistencia{{RSVP_DEADLINE}}, para que podamos transmitir la información correcta al equipo de catering.",
+          fr: "Nous vous avons déjà contactés au sujet de vos régimes alimentaires et de vos allergies, et nous devrions donc avoir les informations que vous nous avez transmises. Si vous avez un doute ou souhaitez modifier une information, merci d’envoyer un message directement à Eva ou Tanguy avant la date limite de réponse{{RSVP_DEADLINE}}, afin que nous puissions transmettre les bonnes informations au traiteur.",
         },
       },
       {

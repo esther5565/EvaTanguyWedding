@@ -29,6 +29,25 @@
   let lang = guest && I18N[guest.lang] ? guest.lang : guess();
   const t = k => (I18N[lang] && I18N[lang][k]) || I18N[DEFAULT_LANG][k] || k;
 
+  /* All deadline displays use the one date in settings.js.
+     Format it in UTC so guests in different time zones see the same calendar day. */
+  function getRsvpDeadline() {
+    const labels = {
+      en: { locale: "en-GB", label: "RSVP deadline", pending: "date to be confirmed" },
+      fr: { locale: "fr-FR", label: "Date limite de réponse", pending: "date à confirmer" },
+      es: { locale: "es-ES", label: "Fecha límite de confirmación", pending: "fecha por confirmar" },
+    }[lang] || { locale: "en-GB", label: "RSVP deadline", pending: "date to be confirmed" };
+    const value = typeof RSVP_DEADLINE === "undefined" ? null : RSVP_DEADLINE;
+    let formatted = labels.pending;
+    if (typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value)) {
+      const date = new Date(value + "T00:00:00Z");
+      if (Number.isFinite(date.getTime()) && date.toISOString().slice(0, 10) === value) {
+        formatted = new Intl.DateTimeFormat(labels.locale, { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(date);
+      }
+    }
+    return { label: labels.label, date: formatted };
+  }
+
   function renderHeader() {
     const el = $("top"); if (!el) return;
     el.innerHTML = '<a class="brand" href="index.html">Eva &amp; Tanguy</a><nav aria-label="Main">' +
@@ -71,6 +90,8 @@
     document.querySelectorAll("[data-i18n-ph]").forEach(el => el.placeholder = t(el.dataset.i18nPh));
     document.querySelectorAll("[data-i18n-aria]").forEach(el => el.setAttribute("aria-label", t(el.dataset.i18nAria)));
     renderHeader(); renderProgram(); renderEvent();
+    const deadline = $("rsvp-deadline");
+    if (deadline) { const info = getRsvpDeadline(); deadline.textContent = info.label + ": " + info.date; }
     if (page !== "home") document.title = t("nav." + page) + " – Eva & Tanguy";
     if (guest && $("welcome")) $("welcome").textContent = t("welcome") + ", " + guest.first;
   }
@@ -432,7 +453,7 @@
 
     /* Text with [label](https://link) support, built with DOM nodes (nothing typed here can inject HTML) */
     function richText(el, text) {
-      String(text).split(/\n+/).forEach(line => {
+      String(text).replace(/\{\{RSVP_DEADLINE\}\}/g, () => " (" + getRsvpDeadline().date + ")").split(/\n+/).forEach(line => {
         const p = document.createElement("p"), re = /\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g;
         let last = 0, m;
         while ((m = re.exec(line))) {
