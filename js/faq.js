@@ -473,9 +473,9 @@ const FAQ = [
       {
         q: { en: "What is the dress code?", es: "¿Cuál es el código de vestimenta?", fr: "Quel est le code vestimentaire ?" },
         a: {
-          en: "[Add the dress code and any colours to wear or avoid.]",
-          es: "[Añade el código de vestimenta y los colores que se recomiendan o se deben evitar.]",
-          fr: "[Ajoutez le code vestimentaire et les couleurs à porter ou à éviter.]",
+          en: "Think Spanish wedding chic: modern, elegant attire with a festive touch. Feel free to embrace colour and celebrate in style.\nOne golden rule: please do not wear white — that colour is reserved for the bride.",
+          es: "Una boda al más puro estilo español: chic, moderna y elegante, con un toque festivo. Apostad por el color y venid a celebrar con estilo.\nUna regla de oro: nada de blanco, por favor; ese color está reservado para la novia.",
+          fr: "Place à l’élégance à l’espagnole : des tenues chics, modernes et raffinées, avec une touche festive. Osez la couleur et venez célébrer cette journée avec style.\nUne règle d’or : pas de blanc, s’il vous plaît — cette couleur est réservée à la mariée.",
         },
       },
       {
