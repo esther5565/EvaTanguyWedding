@@ -1,5 +1,10 @@
 (function () {
   "use strict";
+  /* Active wedding location, independent of the guest invitation data. */
+  const WEDDING_VENUE = {
+    address: "Finca Mas Batlle, Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Spain",
+    maps: "https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8",
+  };
   const $ = id => document.getElementById(id);
   const body = document.body, page = body.dataset.page, KEY = "wedding-guest";
   const NAV = [["rsvp", "rsvp.html"], ["program", "program.html"], ["qa", "qa.html"], ["moments", "moments.html"], ["about-us", "about-us.html"]];
@@ -52,9 +57,9 @@
       const s = new Intl.DateTimeFormat(locale, { weekday: "long", day: "numeric", month: "long", year: "numeric" }).format(WEDDING);
       dateEl.textContent = s.charAt(0).toUpperCase() + s.slice(1);
     }
-    if (place && typeof VENUE !== "undefined") {
-      $("event-address").textContent = VENUE.address;
-      place.href = VENUE.maps || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(VENUE.address);
+    if (place && typeof WEDDING_VENUE !== "undefined") {
+      $("event-address").textContent = WEDDING_VENUE.address;
+      place.href = WEDDING_VENUE.maps || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(WEDDING_VENUE.address);
       place.title = t("program.maps");
     }
   }
@@ -441,10 +446,10 @@
     /* Accommodation cards use the same accessible, native details controls as travel plans. */
     function renderStayGroups(el, groups) {
       const ui = {
-        en: { website: "Website", call: "Call", map: "Map", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" },
-        fr: { website: "Site web", call: "Appeler", map: "Carte", prices: "Source du tarif", reviews: "Source des avis", previous: "Fiche Naturaki" },
-        es: { website: "Web", call: "Llamar", map: "Mapa", prices: "Fuente del precio", reviews: "Fuente de las reseñas", previous: "Ficha de Naturaki" },
-      }[lang] || { website: "Website", call: "Call", map: "Map", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" };
+        en: { website: "Website", call: "Call", map: "Map", directions: "Driving directions to Mas Batlle", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" },
+        fr: { website: "Site web", call: "Appeler", map: "Carte", directions: "Itinéraire vers Mas Batlle", prices: "Source du tarif", reviews: "Source des avis", previous: "Fiche Naturaki" },
+        es: { website: "Web", call: "Llamar", map: "Mapa", directions: "Cómo llegar a Mas Batlle", prices: "Fuente del precio", reviews: "Fuente de las reseñas", previous: "Ficha de Naturaki" },
+      }[lang] || { website: "Website", call: "Call", map: "Map", directions: "Driving directions to Mas Batlle", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" };
       const span = (cls, text) => { const s = document.createElement("span"); s.className = cls; s.textContent = text; return s; };
       const link = (cls, text, url) => {
         const a = document.createElement("a"); a.className = cls; a.textContent = text; a.href = url;
@@ -467,6 +472,7 @@
             span("faq-stay-contact", stay.address),
             span("faq-stay-description", pick(stay.description))
           );
+          if (stay.distance) heading.append(span("faq-stay-distance", pick(stay.distance)));
           summary.append(heading); body.className = "faq-route-body";
           if (stay.note) richText(body, pick(stay.note));
           actions.className = "faq-stay-actions";
@@ -476,6 +482,12 @@
             link("faq-stay-action", ui.call, "tel:" + stay.phone.replace(/\s/g, "")),
             link("faq-stay-action", ui.map, mapUrl)
           );
+          if (stay.distance && typeof WEDDING_VENUE !== "undefined") {
+            const routeUrl = "https://www.google.com/maps/dir/?api=1&origin=" +
+              encodeURIComponent(stay.name + ", " + stay.address) +
+              "&destination=" + encodeURIComponent(WEDDING_VENUE.address) + "&travelmode=driving";
+            actions.append(link("faq-stay-action", ui.directions, routeUrl));
+          }
           if (stay.extraWebsite) actions.append(link("faq-stay-action", ui.previous, stay.extraWebsite));
           sources.className = "faq-stay-sources";
           sources.append(link("", ui.prices, stay.priceSource), link("", ui.reviews, stay.ratingSource));

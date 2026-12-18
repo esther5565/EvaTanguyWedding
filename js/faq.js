@@ -9,7 +9,7 @@
    - Optional routes: an array of expandable travel plans, each with a multilingual
      title, time and body (body supports the same links as answers).
    - Optional stayGroups: multilingual group titles and property cards. Each card
-     has a price, rating, phone, address, description and booking/review links.
+     has a price, rating, phone, address, description, distance and booking/review links.
    - Anything in [square brackets] below is a PLACEHOLDER: replace it with your answer.
    - Optional: show a question only to some invitations, with the program keys
      from guests.js:      programs: ["full"],
@@ -117,9 +117,9 @@ const FAQ = [
       {
         q: { en: "Where should I stay?", es: "¿Dónde me alojo?", fr: "Où loger ?" },
         a: {
-          "en": "We’ve put together some of our favourite places to stay, whether you’d prefer to enjoy Girona’s historic centre or relax in the countryside near the masia. Contact the hotels directly, mention Eva & Tanguy’s wedding and ask about group rates if you’re booking several rooms together. Wedding discount codes are not yet confirmed.\nThe prices shown are a guide based on public rates checked in December 2026 or published property tariffs, not guaranteed rates for the wedding dates. Check availability, taxes and the total price before booking. Ratings are snapshots from the named review platform.",
-          "fr": "Nous avons sélectionné quelques-uns de nos hébergements préférés, que vous souhaitiez profiter du centre historique de Girona ou vous détendre à la campagne près de la masia. Contactez directement les hôtels, mentionnez le mariage d’Eva et Tanguy et demandez un tarif de groupe si vous réservez plusieurs chambres ensemble. Les codes de réduction du mariage ne sont pas encore confirmés.\nLes prix sont indicatifs, d’après les tarifs publics consultés en décembre 2026 ou les tarifs publiés par les hébergements. Ils ne sont pas garantis aux dates du mariage. Vérifiez la disponibilité, les taxes et le prix total avant de réserver. Les notes proviennent des plateformes indiquées.",
-          "es": "Hemos seleccionado algunos de nuestros alojamientos favoritos, tanto si prefieres disfrutar del centro histórico de Girona como si quieres relajarte en el campo cerca de la masía. Contacta directamente con los hoteles, menciona la boda de Eva y Tanguy y pregunta por tarifas de grupo si reserváis varias habitaciones juntos. Los códigos de descuento de la boda aún no están confirmados.\nLos precios son orientativos, según tarifas públicas consultadas en diciembre de 2026 o las tarifas publicadas por los alojamientos. No están garantizados para las fechas de la boda. Comprueba disponibilidad, impuestos y precio total antes de reservar. Las puntuaciones proceden de las plataformas indicadas."
+          "en": "Our wedding will take place at [Finca Mas Batlle](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8), a traditional Catalan country house (masia) in La Creueta, near Girona. We’ve put together some of our favourite places to stay, whether you’d prefer to enjoy Girona’s historic centre or relax in the countryside around Sant Gregori. Contact the hotels directly, mention Eva & Tanguy’s wedding and ask about group rates if you’re booking several rooms together. Wedding discount codes are not yet confirmed.\nDistances are approximate straight-line distances to the wedding venue, not driving distances. Open any accommodation and select Driving directions to Mas Batlle for the actual road route and travel time.\nThe prices shown are a guide based on public rates checked in December 2026 or published property tariffs, not guaranteed rates for the wedding dates. Check availability, taxes and the total price before booking. Ratings are snapshots from the named review platform.",
+          "fr": "Notre mariage aura lieu à la [Finca Mas Batlle](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8), une maison de campagne catalane traditionnelle (masia) à La Creueta, près de Girona. Nous avons sélectionné quelques-uns de nos hébergements préférés, que vous souhaitiez profiter du centre historique de Girona ou vous détendre à la campagne aux alentours de Sant Gregori. Contactez directement les hôtels, mentionnez le mariage d’Eva et Tanguy et demandez un tarif de groupe si vous réservez plusieurs chambres ensemble. Les codes de réduction du mariage ne sont pas encore confirmés.\nLes distances à vol d’oiseau jusqu’au lieu du mariage sont approximatives. Ouvrez la fiche d’un hébergement et sélectionnez Itinéraire vers Mas Batlle pour connaître le trajet et la durée en voiture.\nLes prix sont indicatifs, d’après les tarifs publics consultés en décembre 2026 ou les tarifs publiés par les hébergements. Ils ne sont pas garantis aux dates du mariage. Vérifiez la disponibilité, les taxes et le prix total avant de réserver. Les notes proviennent des plateformes indiquées.",
+          "es": "Nuestra boda se celebrará en la [Finca Mas Batlle](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8), una masía catalana tradicional situada en La Creueta, cerca de Girona. Hemos seleccionado algunos de nuestros alojamientos favoritos, tanto si prefieres disfrutar del centro histórico de Girona como si quieres relajarte en el campo en los alrededores de Sant Gregori. Contacta directamente con los hoteles, menciona la boda de Eva y Tanguy y pregunta por tarifas de grupo si reserváis varias habitaciones juntos. Los códigos de descuento de la boda aún no están confirmados.\nLas distancias al lugar de la boda son aproximadas y en línea recta, no por carretera. Abre la ficha de cualquier alojamiento y selecciona Cómo llegar a Mas Batlle para consultar la ruta y el tiempo reales en coche.\nLos precios son orientativos, según tarifas públicas consultadas en diciembre de 2026 o las tarifas publicadas por los alojamientos. No están garantizados para las fechas de la boda. Comprueba disponibilidad, impuestos y precio total antes de reservar. Las puntuaciones proceden de las plataformas indicadas."
         },
         stayGroups: [
           {
@@ -155,7 +155,12 @@ const FAQ = [
                 },
                 "website": "https://hotelsultoniagirona.com/es/",
                 "priceSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html",
-                "ratingSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html"
+                "ratingSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html",
+                "distance": {
+                  "en": "≈ 3.1 km to Mas Batlle · straight-line",
+                  "fr": "≈ 3,1 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 3,1 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Hotel Carlemany Girona",
@@ -178,7 +183,12 @@ const FAQ = [
                 },
                 "website": "https://www.hotelcarlemanygirona.com",
                 "priceSource": "https://es.hoteles.com/de1633509-st4/4-estrellas-hoteles-girona-espana/",
-                "ratingSource": "https://www.booking.com/hotel/es/carlemanygirona.html"
+                "ratingSource": "https://www.booking.com/hotel/es/carlemanygirona.html",
+                "distance": {
+                  "en": "≈ 2.6 km to Mas Batlle · straight-line",
+                  "fr": "≈ 2,6 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 2,6 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Hotel Ciutat de Girona",
@@ -201,7 +211,12 @@ const FAQ = [
                 },
                 "website": "https://www.hotelciutatdegirona.com/es",
                 "priceSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html",
-                "ratingSource": "https://www.booking.com/hotel/es/ciutatdegerona.html"
+                "ratingSource": "https://www.booking.com/hotel/es/ciutatdegerona.html",
+                "distance": {
+                  "en": "≈ 3 km to Mas Batlle · straight-line",
+                  "fr": "≈ 3 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 3 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Hotel Palau de Bellavista Girona by URH",
@@ -224,7 +239,12 @@ const FAQ = [
                 },
                 "website": "https://www.urhbellavistagironahotel.com/es/",
                 "priceSource": "https://es.hoteles.com/nh10817355/hoteles-en-palau-girona-espana/",
-                "ratingSource": "https://www.booking.com/hotel/es/palau-de-bellavista.html"
+                "ratingSource": "https://www.booking.com/hotel/es/palau-de-bellavista.html",
+                "distance": {
+                  "en": "≈ 2.1 km to Mas Batlle · straight-line",
+                  "fr": "≈ 2,1 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 2,1 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Best Western Premier CMC Girona",
@@ -247,15 +267,20 @@ const FAQ = [
                 },
                 "website": "https://hotelcmcgirona.com",
                 "priceSource": "https://es.hoteles.com/nh10817355/hoteles-en-palau-girona-espana/",
-                "ratingSource": "https://www.booking.com/hotel/es/solmeliagirona.html"
+                "ratingSource": "https://www.booking.com/hotel/es/solmeliagirona.html",
+                "distance": {
+                  "en": "≈ 2.7 km to Mas Batlle · straight-line",
+                  "fr": "≈ 2,7 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 2,7 km hasta Mas Batlle · en línea recta"
+                }
               }
             ]
           },
           {
             "title": {
-              "en": "Rural stays in Sant Gregori · near the masia",
-              "fr": "Hébergements ruraux à Sant Gregori · près de la masia",
-              "es": "Turismo rural en Sant Gregori · cerca de la masía"
+              "en": "Rural stays in Sant Gregori",
+              "fr": "Hébergements ruraux à Sant Gregori",
+              "es": "Turismo rural en Sant Gregori"
             },
             "stays": [
               {
@@ -279,7 +304,12 @@ const FAQ = [
                 },
                 "website": "https://www.maslacasassa.com",
                 "priceSource": "https://www.booking.com/booking-home/city/es/san-gregorio.es.html",
-                "ratingSource": "https://www.booking.com/booking-home/city/es/san-gregorio.es.html"
+                "ratingSource": "https://www.booking.com/booking-home/city/es/san-gregorio.es.html",
+                "distance": {
+                  "en": "≈ 6.6 km to Mas Batlle · straight-line",
+                  "fr": "≈ 6,6 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 6,6 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Mas Gibert",
@@ -307,7 +337,12 @@ const FAQ = [
                 },
                 "website": "https://www.hotelesyo.com/mas-gibert/",
                 "priceSource": "https://www.ruralgia.com/mas-gibert-h-1878903",
-                "ratingSource": "https://www.booking.com/hotel/es/mas-gibert.es.html"
+                "ratingSource": "https://www.booking.com/hotel/es/mas-gibert.es.html",
+                "distance": {
+                  "en": "≈ 9.4 km to Mas Batlle · straight-line",
+                  "fr": "≈ 9,4 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 9,4 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Can Cua",
@@ -335,7 +370,12 @@ const FAQ = [
                 },
                 "website": "https://www.cancua.com",
                 "priceSource": "https://www.valldellemena.cat/?action=show_record&allotjament_id=19&allotjamentcategory_id=3&language=spa&pagina_id=44&tool=llemena&tool_section=allotjament",
-                "ratingSource": "https://turismoruralengirona.com/casas-rurales-girona/can-cua-2/"
+                "ratingSource": "https://turismoruralengirona.com/casas-rurales-girona/can-cua-2/",
+                "distance": {
+                  "en": "≈ 9.5 km to Mas Batlle · straight-line",
+                  "fr": "≈ 9,5 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 9,5 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Mas Font",
@@ -363,7 +403,12 @@ const FAQ = [
                 },
                 "website": "https://tofonamasfont.com",
                 "priceSource": "https://tofonamasfont.com/es/allotjament-mas-font/",
-                "ratingSource": "https://www.sensacionrural.es/casas-rurales-en-girona/mas-font_53336"
+                "ratingSource": "https://www.sensacionrural.es/casas-rurales-en-girona/mas-font_53336",
+                "distance": {
+                  "en": "≈ 10 km to Mas Batlle · straight-line",
+                  "fr": "≈ 10 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 10 km hasta Mas Batlle · en línea recta"
+                }
               },
               {
                 "name": "Can Parés",
@@ -392,7 +437,12 @@ const FAQ = [
                 "website": "https://canparesrural.cat/es/contacta-con-nosotros/",
                 "priceSource": "https://canparesrural.cat/es/tarifas/",
                 "ratingSource": "https://www.google.com/maps/search/?api=1&query=Can+Par%C3%A9s+Sant+Gregori",
-                "extraWebsite": "https://www.naturaki.com/es/canpares/"
+                "extraWebsite": "https://www.naturaki.com/es/canpares/",
+                "distance": {
+                  "en": "≈ 7.5 km to Mas Batlle · straight-line",
+                  "fr": "≈ 7,5 km de Mas Batlle · à vol d’oiseau",
+                  "es": "≈ 7,5 km hasta Mas Batlle · en línea recta"
+                }
               }
             ]
           }
@@ -401,9 +451,9 @@ const FAQ = [
       {
         q: { en: "How do I get to the venue?", es: "¿Cómo llego al lugar de la boda?", fr: "Comment rejoindre le lieu de la cérémonie ?" },
         a: {
-          en: "[Add the venue address, parking information and whether a shuttle is provided.]",
-          es: "[Añade la dirección del lugar, información de aparcamiento y si habrá autobús o transporte.]",
-          fr: "[Ajoutez l’adresse du lieu, les informations de parking et si une navette est prévue.]",
+          en: "Our wedding venue is Finca Mas Batlle, a beautiful Catalan masia just outside Girona.\nAddress: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Spain.\n[Open Mas Batlle in Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) to plan your journey by car or taxi.",
+          es: "La boda se celebrará en la Finca Mas Batlle, una preciosa masía catalana a las afueras de Girona.\nDirección: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, España.\n[Ver Mas Batlle en Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) para planificar el trayecto en coche o taxi.",
+          fr: "Notre mariage aura lieu à la Finca Mas Batlle, une magnifique masia catalane aux portes de Girona.\nAdresse : Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Espagne.\n[Voir Mas Batlle sur Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) pour préparer votre trajet en voiture ou en taxi.",
         },
       },
     ],

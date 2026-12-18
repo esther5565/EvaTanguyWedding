@@ -2,7 +2,7 @@
 const I18N = {
   en: {
     "nav.rsvp": "RSVP", "nav.program": "Program", "nav.qa": "FAQ", "nav.moments": "Moments", "nav.about-us": "About us",
-    "where": "Girona, Spain · September 25th",
+    "where": "Mas Batlle, Girona · September 25th",
     "welcome": "Welcome", "scroll": "Scroll",
     "cd.days": "Days", "cd.hours": "Hours", "cd.min": "Min", "cd.sec": "Sec",
     "firstname": "Name", "surname": "Surname", "enter": "Enter",
@@ -35,7 +35,7 @@ const I18N = {
   },
   es: {
     "nav.rsvp": "RSVP", "nav.program": "Programa", "nav.qa": "Preguntas frecuentes", "nav.moments": "Momentos", "nav.about-us": "Sobre nosotros",
-    "where": "Girona, España · 25 de septiembre",
+    "where": "Mas Batlle, Girona · 25 de septiembre",
     "welcome": "Hola", "scroll": "Desliza",
     "cd.days": "Días", "cd.hours": "Horas", "cd.min": "Min", "cd.sec": "Seg",
     "firstname": "Nombre", "surname": "Apellido", "enter": "Entrar",
@@ -68,7 +68,7 @@ const I18N = {
   },
   fr: {
     "nav.rsvp": "RSVP", "nav.program": "Programme", "nav.qa": "FAQ", "nav.moments": "Moments", "nav.about-us": "À propos de nous",
-    "where": "Girona, Espagne · 25 septembre",
+    "where": "Mas Batlle, Girona · 25 septembre",
     "welcome": "Bienvenue", "scroll": "Faites défiler",
     "cd.days": "Jours", "cd.hours": "Heures", "cd.min": "Min", "cd.sec": "Sec",
     "firstname": "Prénom", "surname": "Nom", "enter": "Entrer",

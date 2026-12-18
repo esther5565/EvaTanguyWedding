@@ -316,6 +316,7 @@ body.lb-open { overflow: hidden; }
 .faq-stay-rating { color: var(--accent); }
 .faq-stay-contact { font-family: "Jost", sans-serif; font-size: .77rem; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
 .faq-stay-description { margin-top: .1rem; font-size: 1.14rem; line-height: 1.35; }
+.faq-stay-distance { font-family: "Jost", sans-serif; font-size: .8rem; line-height: 1.45; color: var(--accent); }
 .faq-stay-actions, .faq-stay-sources { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; }
 .faq-stay-actions a.faq-stay-action { font-family: "Jost", sans-serif; font-size: .82rem; padding: .35rem .7rem; border: 1px solid rgba(241, 220, 192, .4); border-radius: 6px; color: var(--accent); text-decoration: none; }
 .faq-stay-actions a.faq-stay-action:hover { background: rgba(241, 220, 192, .09); }
