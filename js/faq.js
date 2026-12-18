@@ -528,9 +528,9 @@ const FAQ = [
       {
         q: { en: "Can I bring my children?", es: "¿Puedo llevar a mis hijos?", fr: "Puis-je venir avec mes enfants ?" },
         a: {
-          en: "[Add your policy on children and any childcare arrangements.]",
-          es: "[Añade vuestra política sobre niños y si habrá servicio de cuidado infantil.]",
-          fr: "[Ajoutez votre position sur les enfants et un éventuel mode de garde.]",
+          en: "As much as we love your little ones, we’ve chosen to make our wedding an adults-only celebration. With loud music and a lively party atmosphere, we feel the festivities will be better suited to adults.\nUnfortunately, we won’t be able to welcome children or provide a childcare service on the day. Thank you for your understanding — we hope you can enjoy this special celebration with us!",
+          es: "Aunque queremos mucho a vuestros peques, hemos decidido que nuestra boda sea una celebración exclusiva para adultos. Con música alta y un ambiente muy festivo, creemos que la celebración será más adecuada para los adultos.\nLamentablemente, no podremos recibir a niños ni ofrecer un servicio de cuidado infantil ese día. Muchas gracias por vuestra comprensión. ¡Esperamos que podáis disfrutar con nosotros de esta celebración tan especial!",
+          fr: "Même si nous adorons vos petits bouts, nous avons choisi de réserver notre mariage aux adultes. Avec une musique forte et une ambiance festive, nous pensons que la fête sera davantage adaptée aux adultes.\nMalheureusement, nous ne pourrons pas accueillir les enfants ni proposer de service de garde ce jour-là. Merci de votre compréhension — nous espérons que vous pourrez profiter de cette belle célébration avec nous !",
         },
       },
       {
