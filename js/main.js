@@ -506,10 +506,16 @@
       panel.setAttribute("aria-labelledby", "tab-" + tp.id);
       panel.replaceChildren();
       tp.items.forEach(it => {
-        const row = document.createElement("div"), q = document.createElement("h3"), a = document.createElement("div");
-        row.className = "faq-row"; q.className = "faq-q"; a.className = "faq-a";
+        const hasRoutes = Array.isArray(it.routes) && it.routes.length > 0;
+        const hasStays = Array.isArray(it.stayGroups) && it.stayGroups.length > 0;
+        const fold = hasRoutes || hasStays;
+        // Keep long practical guides closed on arrival; individual options remain expandable.
+        const row = document.createElement(fold ? "details" : "div");
+        const q = document.createElement(fold ? "span" : "h3"), a = document.createElement("div");
+        row.className = fold ? "faq-row faq-fold" : "faq-row";
+        q.className = "faq-q"; a.className = "faq-a";
         q.textContent = pick(it.q); richText(a, pick(it.a));
-        if (Array.isArray(it.routes) && it.routes.length) {
+        if (hasRoutes) {
           const list = document.createElement("div"); list.className = "faq-routes";
           it.routes.forEach(route => {
             const details = document.createElement("details"), summary = document.createElement("summary");
@@ -523,8 +529,18 @@
           });
           a.append(list);
         }
-        if (Array.isArray(it.stayGroups) && it.stayGroups.length) renderStayGroups(a, it.stayGroups);
-        row.append(q, a); panel.append(row);
+        if (hasStays) renderStayGroups(a, it.stayGroups);
+        if (fold) {
+          const summary = document.createElement("summary"), preview = document.createElement("span");
+          preview.className = "faq-fold-preview";
+          preview.textContent = pick(hasRoutes
+            ? { en: "Train, car or plane", fr: "Train, voiture ou avion", es: "Tren, coche o avión" }
+            : { en: "Hotels in Girona and rural stays", fr: "Hôtels à Girona et hébergements ruraux", es: "Hoteles en Girona y alojamientos rurales" });
+          summary.append(q, preview); row.append(summary, a);
+        } else {
+          row.append(q, a);
+        }
+        panel.append(row);
       });
       panel.classList.remove("in"); void panel.offsetWidth; panel.classList.add("in");
     }
