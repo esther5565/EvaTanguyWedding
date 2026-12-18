@@ -536,9 +536,9 @@ const FAQ = [
       {
         q: { en: "Can I bring a +1?", es: "¿Puedo traer un acompañante (+1)?", fr: "Puis-je venir accompagné(e) (+1) ?" },
         a: {
-          en: "[Explain who can bring a +1. Guests who can will see the question on the RSVP page.]",
-          es: "[Explica quién puede traer un acompañante. Quienes puedan verán la pregunta en la página RSVP.]",
-          fr: "[Expliquez qui peut venir accompagné. Les invités concernés verront la question sur la page RSVP.]",
+          en: "If your invitation includes a +1, you’ll see the option to add them when you confirm your attendance on the RSVP page. As Mas Batlle has limited capacity, we’ve carefully planned our guest list, including all allocated plus-ones.\nIf the +1 option does not appear, please do not bring an additional guest. Thank you so much for your understanding and for helping us make this day special for everyone!",
+          es: "Si vuestra invitación incluye un acompañante (+1), al confirmar vuestra asistencia en la página RSVP aparecerá la opción de añadirlo. Como el aforo de Mas Batlle es limitado, hemos organizado cuidadosamente la lista de invitados, contando también a todos los acompañantes previstos.\nSi no aparece la opción de añadir un +1, os pedimos que no traigáis a ningún invitado adicional. Muchas gracias por vuestra comprensión y por ayudarnos a que este día sea especial para todos.",
+          fr: "Si votre invitation comprend un accompagnant (+1), vous pourrez l’ajouter lorsque vous confirmerez votre présence sur la page RSVP. La capacité d’accueil de Mas Batlle étant limitée, nous avons soigneusement établi notre liste d’invités en tenant compte de tous les accompagnants prévus.\nSi l’option +1 ne s’affiche pas, merci de ne pas venir avec un invité supplémentaire. Merci beaucoup de votre compréhension et de nous aider à faire de cette journée un moment spécial pour tous !",
         },
       },
       {
