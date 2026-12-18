@@ -571,14 +571,6 @@ const FAQ = [
           fr: "Votre présence est le plus beau cadeau que nous puissions recevoir. Nous savons que certains d’entre vous viennent de loin, et le temps, les efforts et les frais que cela représente nous touchent énormément.\nSi vous souhaitez nous offrir quelque chose, toute contribution à notre cagnotte de voyage de noces, y compris en espèces le jour du mariage, sera accueillie avec beaucoup de gratitude. Ce n’est en aucun cas une obligation. Le plus important pour nous est de partager cette journée si spéciale avec vous !",
         },
       },
-      {
-        q: { en: "How can I send a gift?", es: "¿Cómo puedo enviar un regalo?", fr: "Comment envoyer un cadeau ?" },
-        a: {
-          en: "[Add instructions for giving a gift in person or by delivery.]",
-          es: "[Añade instrucciones para entregar un regalo en persona o por envío.]",
-          fr: "[Ajoutez les instructions pour offrir un cadeau en main propre ou par livraison.]",
-        },
-      },
     ],
   },
 ];
