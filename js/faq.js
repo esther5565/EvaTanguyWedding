@@ -558,9 +558,9 @@ const FAQ = [
       {
         q: { en: "Do you have a gift list?", es: "¿Tenéis lista de regalos?", fr: "Avez-vous une liste de cadeaux ?" },
         a: {
-          en: "[Add a link to your gift list or honeymoon fund. Avoid putting bank details on this page.]",
-          es: "[Añade un enlace a vuestra lista de regalos o fondo de luna de miel. Evita poner datos bancarios en esta página.]",
-          fr: "[Ajoutez un lien vers votre liste de cadeaux ou cagnotte de voyage de noces. Évitez de mettre des coordonnées bancaires sur cette page.]",
+          en: "Rather than a traditional gift list, we’ve chosen a honeymoon fund to help us make more wonderful memories together. If you’d like to contribute, you’re welcome to give in cash on the wedding day or by bank transfer.\nFor privacy and security, please contact Eva or Tanguy directly for our bank details. Thank you for helping us begin our next adventure!",
+          es: "En lugar de una lista de regalos tradicional, hemos optado por un fondo para nuestra luna de miel, para seguir creando recuerdos inolvidables juntos. Si os apetece contribuir, podéis hacerlo en efectivo el día de la boda o mediante transferencia bancaria.\nPor privacidad y seguridad, escribid directamente a Eva o Tanguy para recibir nuestros datos bancarios. ¡Gracias por ayudarnos a comenzar nuestra próxima aventura!",
+          fr: "Plutôt qu’une liste de mariage traditionnelle, nous avons choisi une cagnotte pour notre voyage de noces, afin de continuer à créer de merveilleux souvenirs ensemble. Si vous souhaitez y participer, vous pouvez le faire en espèces le jour du mariage ou par virement bancaire.\nPar souci de confidentialité et de sécurité, contactez directement Eva ou Tanguy pour obtenir nos coordonnées bancaires. Merci de nous aider à commencer cette nouvelle aventure !",
         },
       },
       {
