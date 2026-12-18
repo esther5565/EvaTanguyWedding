@@ -453,9 +453,9 @@ const FAQ = [
       {
         q: { en: "How do I get to the venue?", es: "¿Cómo llego al lugar de la boda?", fr: "Comment rejoindre le lieu de la cérémonie ?" },
         a: {
-          en: "Our wedding venue is Finca Mas Batlle, a beautiful Catalan masia just outside Girona.\nAddress: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Spain.\n[Open Mas Batlle in Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) to plan your journey by car or taxi.",
-          es: "La boda se celebrará en la Finca Mas Batlle, una preciosa masía catalana a las afueras de Girona.\nDirección: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, España.\n[Ver Mas Batlle en Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) para planificar el trayecto en coche o taxi.",
-          fr: "Notre mariage aura lieu à la Finca Mas Batlle, une magnifique masia catalane aux portes de Girona.\nAdresse : Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Espagne.\n[Voir Mas Batlle sur Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) pour préparer votre trajet en voiture ou en taxi.",
+          en: "Our wedding venue is Finca Mas Batlle, a beautiful Catalan masia just outside Girona.\nAddress: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Spain.\n[Open Mas Batlle in Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) to plan your journey by car or taxi.\nWedding buses will also be available from Girona. See [transport information in the Program](https://esther5565.github.io/EvaTanguyWedding/program.html#transport).",
+          es: "La boda se celebrará en la Finca Mas Batlle, una preciosa masía catalana a las afueras de Girona.\nDirección: Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, España.\n[Ver Mas Batlle en Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) para planificar el trayecto en coche o taxi.\nTambién habrá autobuses para la boda desde Girona. Consulta la [información sobre el transporte en el Programa](https://esther5565.github.io/EvaTanguyWedding/program.html#transport).",
+          fr: "Notre mariage aura lieu à la Finca Mas Batlle, une magnifique masia catalane aux portes de Girona.\nAdresse : Carretera dels Àngels, km 0,2, 17241 La Creueta, Girona, Espagne.\n[Voir Mas Batlle sur Google Maps](https://maps.app.goo.gl/BcDh3CsVcmZQUS7t8) pour préparer votre trajet en voiture ou en taxi.\nDes navettes seront également disponibles depuis Girona. Consultez les [informations sur le transport dans le Programme](https://esther5565.github.io/EvaTanguyWedding/program.html#transport).",
         },
       },
     ],
@@ -467,9 +467,9 @@ const FAQ = [
       {
         q: { en: "What time does it start?", es: "¿A qué hora empieza?", fr: "À quelle heure ça commence ?" },
         a: {
-          en: "[Add the arrival time and a short summary of the day. The full schedule is on the Program page.]",
-          es: "[Añade la hora de llegada y un breve resumen del día. El programa completo está en la página Programa.]",
-          fr: "[Ajoutez l’heure d’arrivée et un bref résumé de la journée. Le programme complet est sur la page Programme.]",
+          en: "Please visit your [Program page](https://esther5565.github.io/EvaTanguyWedding/program.html) for your arrival time, the day's schedule and the wedding venue address.\nTo make your journey easier, buses will be available from Girona to Mas Batlle. You’ll also find [transport information](https://esther5565.github.io/EvaTanguyWedding/program.html#transport) in the Program, with departure times and pick-up locations to be confirmed.",
+          es: "Consulta tu [página del Programa](https://esther5565.github.io/EvaTanguyWedding/program.html) para conocer la hora de llegada, el horario del día y la dirección del lugar de la boda.\nPara facilitaros el desplazamiento, habrá autobuses desde Girona hasta Mas Batlle. También encontrarás la [información sobre el transporte](https://esther5565.github.io/EvaTanguyWedding/program.html#transport) en el Programa, con los horarios de salida y puntos de recogida pendientes de confirmar.",
+          fr: "Consultez votre [page Programme](https://esther5565.github.io/EvaTanguyWedding/program.html) pour connaître votre heure d’arrivée, le déroulement de la journée et l’adresse du lieu du mariage.\nPour faciliter votre trajet, des navettes seront disponibles de Girona jusqu’à Mas Batlle. Vous trouverez également les [informations sur le transport](https://esther5565.github.io/EvaTanguyWedding/program.html#transport) dans le Programme, avec les horaires de départ et les points de rendez-vous à confirmer.",
         },
       },
       {
