@@ -514,9 +514,9 @@ const FAQ = [
       {
         q: { en: "Will drinks be served?", es: "¿Se servirán bebidas?", fr: "Des boissons seront-elles servies ?" },
         a: {
-          en: "[Add details about the bar, which drinks are included and any late-night snacks.]",
-          es: "[Añade detalles sobre el bar, qué bebidas están incluidas y si habrá algo de picar por la noche.]",
-          fr: "[Ajoutez des précisions sur le bar, les boissons incluses et un éventuel en-cas de fin de soirée.]",
+          en: "Of course! Drinks will be served throughout the wedding, from the first toast to the end of the celebrations. When the party gets underway, there will be an open bar and a few snacks to keep you going between dances. Here’s to a wonderful day together!",
+          es: "¡Por supuesto! Habrá bebidas durante toda la boda, desde el primer brindis hasta el final de la celebración. Durante la fiesta disfrutaremos de barra libre y también habrá algo de picar para reponer fuerzas entre baile y baile. ¡Brindemos por un día inolvidable!",
+          fr: "Bien sûr ! Des boissons seront servies tout au long du mariage, du premier toast jusqu’à la fin des festivités. Pendant la soirée, vous pourrez profiter d’un bar à volonté, et quelques en-cas seront également proposés pour reprendre des forces entre deux danses. Trinquons à cette belle journée ensemble !",
         },
       },
     ],
