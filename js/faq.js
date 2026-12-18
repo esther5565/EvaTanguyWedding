@@ -544,9 +544,9 @@ const FAQ = [
       {
         q: { en: "Can I take photos?", es: "¿Puedo hacer fotos?", fr: "Puis-je prendre des photos ?" },
         a: {
-          en: "[Add your photo policy, for example about phones during the ceremony. Guests can share their pictures on the Moments page.]",
-          es: "[Añade vuestra política sobre fotos, por ejemplo sobre móviles durante la ceremonia. Los invitados pueden compartir sus fotos en la página Momentos.]",
-          fr: "[Ajoutez votre position sur les photos, par exemple les téléphones pendant la cérémonie. Les invités peuvent partager leurs photos sur la page Moments.]",
+          en: "Absolutely! You’re more than welcome to capture your favourite moments throughout the wedding. We’d love for you to share your photos on the [Moments page](https://esther5565.github.io/EvaTanguyWedding/moments.html) so that everyone can relive the day together.\nWe’ll also have a photographer there to capture the special memories, so feel free to put your phone away, be present and simply enjoy the celebration with us!",
+          es: "¡Por supuesto! Podéis capturar vuestros momentos favoritos durante toda la boda. Nos encantará que compartáis vuestras fotos en la [página Momentos](https://esther5565.github.io/EvaTanguyWedding/moments.html) para que todos podamos revivir ese día juntos.\nTambién contaremos con un fotógrafo para inmortalizar los momentos especiales, así que podéis guardar el móvil, vivir el momento y disfrutar de la celebración con nosotros.",
+          fr: "Bien sûr ! N’hésitez pas à immortaliser vos moments préférés tout au long du mariage. Nous serons ravis que vous partagiez vos photos sur la [page Moments](https://esther5565.github.io/EvaTanguyWedding/moments.html) afin que nous puissions tous revivre cette belle journée ensemble.\nUn photographe sera également présent pour capturer ces précieux souvenirs, alors n’hésitez pas à ranger votre téléphone, à profiter de l’instant et à savourer la fête avec nous !",
         },
       },
     ],
