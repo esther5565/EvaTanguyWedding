@@ -438,6 +438,53 @@
       });
     }
 
+    /* Accommodation cards use the same accessible, native details controls as travel plans. */
+    function renderStayGroups(el, groups) {
+      const ui = {
+        en: { website: "Website", call: "Call", map: "Map", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" },
+        fr: { website: "Site web", call: "Appeler", map: "Carte", prices: "Source du tarif", reviews: "Source des avis", previous: "Fiche Naturaki" },
+        es: { website: "Web", call: "Llamar", map: "Mapa", prices: "Fuente del precio", reviews: "Fuente de las reseñas", previous: "Ficha de Naturaki" },
+      }[lang] || { website: "Website", call: "Call", map: "Map", prices: "Price reference", reviews: "Review reference", previous: "Naturaki listing" };
+      const span = (cls, text) => { const s = document.createElement("span"); s.className = cls; s.textContent = text; return s; };
+      const link = (cls, text, url) => {
+        const a = document.createElement("a"); a.className = cls; a.textContent = text; a.href = url;
+        if (url.startsWith("https://")) { a.target = "_blank"; a.rel = "noopener"; }
+        return a;
+      };
+      groups.forEach(group => {
+        const section = document.createElement("section"), label = document.createElement("h4"), list = document.createElement("div");
+        section.className = "faq-stay-group"; label.className = "faq-stay-group-title"; label.textContent = pick(group.title);
+        list.className = "faq-routes faq-stays";
+        group.stays.forEach(stay => {
+          const details = document.createElement("details"), summary = document.createElement("summary"), heading = document.createElement("span");
+          const meta = document.createElement("span"), body = document.createElement("div"), actions = document.createElement("div"), sources = document.createElement("div");
+          details.className = "faq-route faq-stay"; heading.className = "faq-route-heading";
+          meta.className = "faq-stay-meta";
+          meta.append(span("faq-stay-price", pick(stay.price)), span("faq-stay-rating", "★ " + pick(stay.rating)));
+          heading.append(
+            span("faq-route-title", stay.name), meta,
+            span("faq-stay-contact", stay.phone),
+            span("faq-stay-contact", stay.address),
+            span("faq-stay-description", pick(stay.description))
+          );
+          summary.append(heading); body.className = "faq-route-body";
+          if (stay.note) richText(body, pick(stay.note));
+          actions.className = "faq-stay-actions";
+          const mapUrl = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(stay.name + ", " + stay.address);
+          actions.append(
+            link("faq-stay-action", ui.website, stay.website),
+            link("faq-stay-action", ui.call, "tel:" + stay.phone.replace(/\s/g, "")),
+            link("faq-stay-action", ui.map, mapUrl)
+          );
+          if (stay.extraWebsite) actions.append(link("faq-stay-action", ui.previous, stay.extraWebsite));
+          sources.className = "faq-stay-sources";
+          sources.append(link("", ui.prices, stay.priceSource), link("", ui.reviews, stay.ratingSource));
+          body.append(actions, sources); details.append(summary, body); list.append(details);
+        });
+        section.append(label, list); el.append(section);
+      });
+    }
+
     function show(id) {
       const tp = topics.find(x => x.id === id) || topics[0];
       tabs.querySelectorAll("[role=tab]").forEach(b => {
@@ -464,6 +511,7 @@
           });
           a.append(list);
         }
+        if (Array.isArray(it.stayGroups) && it.stayGroups.length) renderStayGroups(a, it.stayGroups);
         row.append(q, a); panel.append(row);
       });
       panel.classList.remove("in"); void panel.offsetWidth; panel.classList.add("in");

@@ -304,6 +304,24 @@ body.lb-open { overflow: hidden; }
 .faq-route-body { border-top: 1px solid rgba(241, 220, 192, .15); margin: 0 1rem; padding: .85rem 0 1rem; font-size: 1.2rem; }
 .faq-route-body a { font-size: 1.1rem; }
 
+/* Compact accommodation summaries, with contacts and references in native details. */
+.faq-stay-group { margin-top: 1.5rem; min-width: 0; }
+.faq-stay-group-title { margin: 0 0 .7rem; font-family: "Jost", sans-serif; font-size: .75rem; font-weight: 400; line-height: 1.6; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
+.faq-stays { margin-top: 0; }
+.faq-stay summary { align-items: flex-start; }
+.faq-stay summary::after { margin-top: .15rem; }
+.faq-stay .faq-route-heading { flex: 1; gap: .34rem; }
+.faq-stay-meta { display: flex; flex-wrap: wrap; gap: .3rem .6rem; align-items: baseline; font-family: "Jost", sans-serif; font-size: .78rem; line-height: 1.5; }
+.faq-stay-price { color: var(--accent); }
+.faq-stay-rating { color: var(--accent); }
+.faq-stay-contact { font-family: "Jost", sans-serif; font-size: .77rem; line-height: 1.45; color: var(--text); overflow-wrap: anywhere; }
+.faq-stay-description { margin-top: .1rem; font-size: 1.14rem; line-height: 1.35; }
+.faq-stay-actions, .faq-stay-sources { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; }
+.faq-stay-actions a.faq-stay-action { font-family: "Jost", sans-serif; font-size: .82rem; padding: .35rem .7rem; border: 1px solid rgba(241, 220, 192, .4); border-radius: 6px; color: var(--accent); text-decoration: none; }
+.faq-stay-actions a.faq-stay-action:hover { background: rgba(241, 220, 192, .09); }
+.faq-stay-sources { margin-top: .8rem; }
+.faq-stay-sources a { font-family: "Jost", sans-serif; font-size: .72rem; }
+
 /* ABOUT US: timeline. The layout reacts to the width of the timeline block (container query). */
 .about-intro { max-width: 620px; margin: 2rem auto 3.5rem; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.35rem, 4vw, 1.8rem); line-height: 1.5; }
 .timeline-wrap { container-type: inline-size; width: min(100%, 860px); margin: 0 auto; text-align: left; }

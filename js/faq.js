@@ -8,6 +8,8 @@
        [text shown](https://example.com)
    - Optional routes: an array of expandable travel plans, each with a multilingual
      title, time and body (body supports the same links as answers).
+   - Optional stayGroups: multilingual group titles and property cards. Each card
+     has a price, rating, phone, address, description and booking/review links.
    - Anything in [square brackets] below is a PLACEHOLDER: replace it with your answer.
    - Optional: show a question only to some invitations, with the program keys
      from guests.js:      programs: ["full"],
@@ -115,10 +117,286 @@ const FAQ = [
       {
         q: { en: "Where should I stay?", es: "¿Dónde me alojo?", fr: "Où loger ?" },
         a: {
-          en: "[Add your hotel recommendations, any special rate or discount code, and booking links.]",
-          es: "[Añade vuestras recomendaciones de hoteles, tarifas especiales o códigos de descuento y enlaces de reserva.]",
-          fr: "[Ajoutez vos hôtels recommandés, tarifs spéciaux ou codes de réduction, et les liens de réservation.]",
+          "en": "We’ve put together some of our favourite places to stay, whether you’d prefer to enjoy Girona’s historic centre or relax in the countryside near the masia. Contact the hotels directly, mention Eva & Tanguy’s wedding and ask about group rates if you’re booking several rooms together. Wedding discount codes are not yet confirmed.\nThe prices shown are a guide based on public rates checked in December 2026 or published property tariffs, not guaranteed rates for the wedding dates. Check availability, taxes and the total price before booking. Ratings are snapshots from the named review platform.",
+          "fr": "Nous avons sélectionné quelques-uns de nos hébergements préférés, que vous souhaitiez profiter du centre historique de Girona ou vous détendre à la campagne près de la masia. Contactez directement les hôtels, mentionnez le mariage d’Eva et Tanguy et demandez un tarif de groupe si vous réservez plusieurs chambres ensemble. Les codes de réduction du mariage ne sont pas encore confirmés.\nLes prix sont indicatifs, d’après les tarifs publics consultés en décembre 2026 ou les tarifs publiés par les hébergements. Ils ne sont pas garantis aux dates du mariage. Vérifiez la disponibilité, les taxes et le prix total avant de réserver. Les notes proviennent des plateformes indiquées.",
+          "es": "Hemos seleccionado algunos de nuestros alojamientos favoritos, tanto si prefieres disfrutar del centro histórico de Girona como si quieres relajarte en el campo cerca de la masía. Contacta directamente con los hoteles, menciona la boda de Eva y Tanguy y pregunta por tarifas de grupo si reserváis varias habitaciones juntos. Los códigos de descuento de la boda aún no están confirmados.\nLos precios son orientativos, según tarifas públicas consultadas en diciembre de 2026 o las tarifas publicadas por los alojamientos. No están garantizados para las fechas de la boda. Comprueba disponibilidad, impuestos y precio total antes de reservar. Las puntuaciones proceden de las plataformas indicadas."
         },
+        stayGroups: [
+          {
+            "title": {
+              "en": "Hotels in Girona",
+              "fr": "Hôtels à Girona",
+              "es": "Hoteles en Girona"
+            },
+            "stays": [
+              {
+                "name": "Hotels Ultonia Girona",
+                "price": {
+                  "en": "~€64 (3★) or €79 (4★) / room / night",
+                  "fr": "~64 € (3★) ou 79 € (4★) / chambre / nuit",
+                  "es": "~64 € (3★) o 79 € (4★) / habitación / noche"
+                },
+                "rating": {
+                  "en": "8.1/10 (3★) · 8.8/10 (4★) · Booking.com",
+                  "fr": "8,1/10 (3★) · 8,8/10 (4★) · Booking.com",
+                  "es": "8,1/10 (3★) · 8,8/10 (4★) · Booking.com"
+                },
+                "phone": "+34 972 203 850",
+                "address": "Gran Via de Jaume I, 22, 17001 Girona",
+                "description": {
+                  "en": "Our top pick: two central hotels sharing a rooftop terrace, with options for different budgets.",
+                  "fr": "Notre premier choix : deux hôtels au centre-ville avec une terrasse commune, pour différents budgets.",
+                  "es": "Nuestra primera opción: dos hoteles céntricos con terraza compartida y opciones para distintos presupuestos."
+                },
+                "note": {
+                  "en": "Choose Hotel Ultonia (3★) or Gran Ultonia (4★); they share their reception and main facilities.",
+                  "fr": "Choisissez Hotel Ultonia (3★) ou Gran Ultonia (4★) ; ils partagent la réception et les principaux services.",
+                  "es": "Elige Hotel Ultonia (3★) o Gran Ultonia (4★); comparten recepción y servicios principales."
+                },
+                "website": "https://hotelsultoniagirona.com/es/",
+                "priceSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html",
+                "ratingSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html"
+              },
+              {
+                "name": "Hotel Carlemany Girona",
+                "price": {
+                  "en": "~€142 / room / night",
+                  "fr": "~142 € / chambre / nuit",
+                  "es": "~142 € / habitación / noche"
+                },
+                "rating": {
+                  "en": "8.7/10 · Booking.com",
+                  "fr": "8,7/10 · Booking.com",
+                  "es": "8,7/10 · Booking.com"
+                },
+                "phone": "+34 972 211 212",
+                "address": "Plaça Miquel Santaló i Pavor, 1, 17002 Girona",
+                "description": {
+                  "en": "Elegant, comfortable 4-star hotel between the train station and the old town.",
+                  "fr": "Élégant hôtel 4 étoiles, confortable, entre la gare et la vieille ville.",
+                  "es": "Elegante y cómodo hotel de 4 estrellas, entre la estación y el casco antiguo."
+                },
+                "website": "https://www.hotelcarlemanygirona.com",
+                "priceSource": "https://es.hoteles.com/de1633509-st4/4-estrellas-hoteles-girona-espana/",
+                "ratingSource": "https://www.booking.com/hotel/es/carlemanygirona.html"
+              },
+              {
+                "name": "Hotel Ciutat de Girona",
+                "price": {
+                  "en": "~€109 / room / night",
+                  "fr": "~109 € / chambre / nuit",
+                  "es": "~109 € / habitación / noche"
+                },
+                "rating": {
+                  "en": "8.6/10 · Booking.com",
+                  "fr": "8,6/10 · Booking.com",
+                  "es": "8,6/10 · Booking.com"
+                },
+                "phone": "+34 972 483 038",
+                "address": "Carrer del Nord, 2, 17001 Girona",
+                "description": {
+                  "en": "Stylish central 4-star hotel, ideal for exploring the historic streets on foot.",
+                  "fr": "Hôtel 4 étoiles au cœur de la ville, idéal pour explorer les ruelles historiques à pied.",
+                  "es": "Hotel de 4 estrellas con estilo en pleno centro, ideal para recorrer el casco histórico a pie."
+                },
+                "website": "https://www.hotelciutatdegirona.com/es",
+                "priceSource": "https://www.booking.com/landmark/es/girona-cathedral.es.html",
+                "ratingSource": "https://www.booking.com/hotel/es/ciutatdegerona.html"
+              },
+              {
+                "name": "Hotel Palau de Bellavista Girona by URH",
+                "price": {
+                  "en": "~€85 / room / night",
+                  "fr": "~85 € / chambre / nuit",
+                  "es": "~85 € / habitación / noche"
+                },
+                "rating": {
+                  "en": "8.4/10 · Booking.com",
+                  "fr": "8,4/10 · Booking.com",
+                  "es": "8,4/10 · Booking.com"
+                },
+                "phone": "+34 872 080 670",
+                "address": "Pujada dels Polvorins, 1, 17004 Girona",
+                "description": {
+                  "en": "Quiet hilltop hotel with panoramic terrace and convenient parking; the walk uphill is steep.",
+                  "fr": "Hôtel au calme sur les hauteurs, avec terrasse panoramique et parking pratique ; la montée à pied est raide.",
+                  "es": "Hotel tranquilo en lo alto, con terraza panorámica y aparcamiento cómodo; la subida a pie es pronunciada."
+                },
+                "website": "https://www.urhbellavistagironahotel.com/es/",
+                "priceSource": "https://es.hoteles.com/nh10817355/hoteles-en-palau-girona-espana/",
+                "ratingSource": "https://www.booking.com/hotel/es/palau-de-bellavista.html"
+              },
+              {
+                "name": "Best Western Premier CMC Girona",
+                "price": {
+                  "en": "~€83 / room / night",
+                  "fr": "~83 € / chambre / nuit",
+                  "es": "~83 € / habitación / noche"
+                },
+                "rating": {
+                  "en": "8.2/10 · Booking.com",
+                  "fr": "8,2/10 · Booking.com",
+                  "es": "8,2/10 · Booking.com"
+                },
+                "phone": "+34 972 400 500",
+                "address": "Carrer de Barcelona, 112, 17003 Girona",
+                "description": {
+                  "en": "Practical 4-star hotel with spacious rooms and wellness facilities, a little farther from the old town.",
+                  "fr": "Hôtel 4 étoiles pratique, avec chambres spacieuses et espace bien-être, un peu plus éloigné du centre historique.",
+                  "es": "Hotel práctico de 4 estrellas, con habitaciones amplias y zona de bienestar, algo más alejado del casco histórico."
+                },
+                "website": "https://hotelcmcgirona.com",
+                "priceSource": "https://es.hoteles.com/nh10817355/hoteles-en-palau-girona-espana/",
+                "ratingSource": "https://www.booking.com/hotel/es/solmeliagirona.html"
+              }
+            ]
+          },
+          {
+            "title": {
+              "en": "Rural stays in Sant Gregori · near the masia",
+              "fr": "Hébergements ruraux à Sant Gregori · près de la masia",
+              "es": "Turismo rural en Sant Gregori · cerca de la masía"
+            },
+            "stays": [
+              {
+                "name": "Mas La Casassa",
+                "price": {
+                  "en": "~€130 / room / night",
+                  "fr": "~130 € / chambre / nuit",
+                  "es": "~130 € / habitación / noche"
+                },
+                "rating": {
+                  "en": "9.3/10 · Booking.com",
+                  "fr": "9,3/10 · Booking.com",
+                  "es": "9,3/10 · Booking.com"
+                },
+                "phone": "+34 972 429 749",
+                "address": "Camí del Veïnat de les Cases Noves, s/n, 17150 Sant Gregori",
+                "description": {
+                  "en": "Beautiful historic farmhouse with a pool and individual rooms, a peaceful choice close to Girona.",
+                  "fr": "Belle masia historique avec piscine et chambres individuelles, un choix paisible près de Girona.",
+                  "es": "Preciosa masía histórica con piscina y habitaciones individuales, una opción tranquila cerca de Girona."
+                },
+                "website": "https://www.maslacasassa.com",
+                "priceSource": "https://www.booking.com/booking-home/city/es/san-gregorio.es.html",
+                "ratingSource": "https://www.booking.com/booking-home/city/es/san-gregorio.es.html"
+              },
+              {
+                "name": "Mas Gibert",
+                "price": {
+                  "en": "~€96 / night",
+                  "fr": "~96 € / nuit",
+                  "es": "~96 € / noche"
+                },
+                "rating": {
+                  "en": "9.8/10 · Booking.com",
+                  "fr": "9,8/10 · Booking.com",
+                  "es": "9,8/10 · Booking.com"
+                },
+                "phone": "+34 972 428 846",
+                "address": "Veïnat de l’Església, 17150 Sant Gregori",
+                "description": {
+                  "en": "Highly rated, intimate adults-only rural escape with a garden and pool.",
+                  "fr": "Petit havre de paix rural réservé aux adultes, très bien noté, avec jardin et piscine.",
+                  "es": "Pequeño refugio rural solo para adultos, muy bien valorado, con jardín y piscina."
+                },
+                "note": {
+                  "en": "Adults only; confirm room price and occupancy directly.",
+                  "fr": "Réservé aux adultes ; confirmez le tarif de la chambre et le nombre de personnes directement.",
+                  "es": "Solo adultos; confirma directamente el precio y la ocupación de la habitación."
+                },
+                "website": "https://www.hotelesyo.com/mas-gibert/",
+                "priceSource": "https://www.ruralgia.com/mas-gibert-h-1878903",
+                "ratingSource": "https://www.booking.com/hotel/es/mas-gibert.es.html"
+              },
+              {
+                "name": "Can Cua",
+                "price": {
+                  "en": "€350 / whole house / night",
+                  "fr": "350 € / maison entière / nuit",
+                  "es": "350 € / casa completa / noche"
+                },
+                "rating": {
+                  "en": "4.4/5 · Google Maps",
+                  "fr": "4,4/5 · Google Maps",
+                  "es": "4,4/5 · Google Maps"
+                },
+                "phone": "+34 620 805 504",
+                "address": "Can Cua, s/n, 17150 Sant Gregori",
+                "description": {
+                  "en": "Charming farmhouse for up to 12 guests with a pool, garden and sports facilities.",
+                  "fr": "Masia de charme pour jusqu’à 12 personnes, avec piscine, jardin et équipements sportifs.",
+                  "es": "Encantadora masía para hasta 12 personas, con piscina, jardín y zonas deportivas."
+                },
+                "note": {
+                  "en": "Published standard price for the whole house, not an individual room.",
+                  "fr": "Tarif standard publié pour la maison entière, et non pour une chambre individuelle.",
+                  "es": "Tarifa estándar publicada de la casa completa, no de una habitación individual."
+                },
+                "website": "https://www.cancua.com",
+                "priceSource": "https://www.valldellemena.cat/?action=show_record&allotjament_id=19&allotjamentcategory_id=3&language=spa&pagina_id=44&tool=llemena&tool_section=allotjament",
+                "ratingSource": "https://turismoruralengirona.com/casas-rurales-girona/can-cua-2/"
+              },
+              {
+                "name": "Mas Font",
+                "price": {
+                  "en": "€475 / whole house / day (excl. VAT)",
+                  "fr": "475 € / maison entière / jour (hors TVA)",
+                  "es": "475 € / casa completa / día (sin IVA)"
+                },
+                "rating": {
+                  "en": "4.8/5 · Google Maps",
+                  "fr": "4,8/5 · Google Maps",
+                  "es": "4,8/5 · Google Maps"
+                },
+                "phone": "+34 639 333 301",
+                "address": "Mas Font, Barri del Raval, s/n, 17150 Sant Gregori",
+                "description": {
+                  "en": "Restored country house with private pool, garden and lovely countryside views.",
+                  "fr": "Masia restaurée avec piscine privée, jardin et belles vues sur la campagne.",
+                  "es": "Masía restaurada con piscina privada, jardín y bonitas vistas al campo."
+                },
+                "note": {
+                  "en": "The property's published daily price excludes VAT; ask for the final quote.",
+                  "fr": "Le tarif journalier publié n’inclut pas la TVA ; demandez un devis final.",
+                  "es": "El precio diario publicado no incluye el IVA; solicita el presupuesto final."
+                },
+                "website": "https://tofonamasfont.com",
+                "priceSource": "https://tofonamasfont.com/es/allotjament-mas-font/",
+                "ratingSource": "https://www.sensacionrural.es/casas-rurales-en-girona/mas-font_53336"
+              },
+              {
+                "name": "Can Parés",
+                "price": {
+                  "en": "Contact for current price and availability",
+                  "fr": "Demander le tarif et la disponibilité",
+                  "es": "Consultar precio y disponibilidad"
+                },
+                "rating": {
+                  "en": "4.9/5 · map listing (15 reviews)",
+                  "fr": "4,9/5 · fiche cartographique (15 avis)",
+                  "es": "4,9/5 · ficha de mapa (15 reseñas)"
+                },
+                "phone": "+34 696 047 256",
+                "address": "Can Parés, s/n, 17150 Sant Gregori",
+                "description": {
+                  "en": "Peaceful rural guesthouse; Naturaki no longer lists it as available, so confirm directly before planning a stay.",
+                  "fr": "Maison d’hôtes rurale au calme ; Naturaki ne la propose plus, vérifiez directement avant de prévoir un séjour.",
+                  "es": "Casa rural tranquila; Naturaki ya no la ofrece, confirma directamente antes de planificar la estancia."
+                },
+                "note": {
+                  "en": "The property has its own website and phone number. Its published tariff calendar is outdated; contact the property to confirm whether it is accepting bookings.",
+                  "fr": "L’hébergement dispose de son propre site et numéro. Son calendrier tarifaire publié n’est pas à jour ; contactez-le pour confirmer les réservations.",
+                  "es": "El alojamiento tiene su propia web y teléfono. Su calendario de tarifas publicado está desactualizado; contacta para confirmar que acepta reservas."
+                },
+                "website": "https://canparesrural.cat/es/contacta-con-nosotros/",
+                "priceSource": "https://canparesrural.cat/es/tarifas/",
+                "ratingSource": "https://www.google.com/maps/search/?api=1&query=Can+Par%C3%A9s+Sant+Gregori",
+                "extraWebsite": "https://www.naturaki.com/es/canpares/"
+              }
+            ]
+          }
+        ],
       },
       {
         q: { en: "How do I get to the venue?", es: "¿Cómo llego al lugar de la boda?", fr: "Comment rejoindre le lieu de la cérémonie ?" },
