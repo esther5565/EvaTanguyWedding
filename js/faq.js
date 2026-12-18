@@ -506,9 +506,9 @@ const FAQ = [
       {
         q: { en: "Will there be vegetarian or vegan options?", es: "¿Habrá opciones vegetarianas o veganas?", fr: "Y aura-t-il des options végétariennes ou véganes ?" },
         a: {
-          en: "[Add details about the menu.]",
-          es: "[Añade detalles sobre el menú.]",
-          fr: "[Ajoutez des précisions sur le menu.]",
+          en: "Absolutely! We’ll be happy to accommodate vegetarian and vegan dietary preferences for guests who have let us know their needs. Please make sure Eva or Tanguy are aware of your requirements before the RSVP deadline{{RSVP_DEADLINE}}. We won’t be able to make changes once that date has passed, and we want everyone to be able to enjoy their meal!",
+          es: "¡Por supuesto! Habrá opciones vegetarianas y veganas para quienes nos hayan comunicado sus preferencias alimentarias. Aseguraos de informar a Eva o Tanguy de vuestras necesidades antes de la fecha límite de confirmación de asistencia{{RSVP_DEADLINE}}. Una vez pasada esa fecha, no podremos hacer cambios en el menú y queremos que todo el mundo pueda disfrutar de la comida.",
+          fr: "Bien sûr ! Nous serons ravis de prévoir des options végétariennes et véganes pour les personnes qui nous ont informés de leurs préférences alimentaires. Merci de vous assurer d’avoir informé Eva ou Tanguy de vos besoins avant la date limite de réponse{{RSVP_DEADLINE}}. Une fois cette date passée, nous ne pourrons plus modifier les menus, et nous tenons à ce que chacun puisse profiter du repas !",
         },
       },
       {
