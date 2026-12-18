@@ -450,6 +450,20 @@
         const row = document.createElement("div"), q = document.createElement("h3"), a = document.createElement("div");
         row.className = "faq-row"; q.className = "faq-q"; a.className = "faq-a";
         q.textContent = pick(it.q); richText(a, pick(it.a));
+        if (Array.isArray(it.routes) && it.routes.length) {
+          const list = document.createElement("div"); list.className = "faq-routes";
+          it.routes.forEach(route => {
+            const details = document.createElement("details"), summary = document.createElement("summary");
+            const heading = document.createElement("span"), title = document.createElement("span"), time = document.createElement("span");
+            const body = document.createElement("div");
+            details.className = "faq-route"; heading.className = "faq-route-heading";
+            title.className = "faq-route-title"; title.textContent = pick(route.title);
+            time.className = "faq-route-time"; time.textContent = pick(route.time);
+            body.className = "faq-route-body"; richText(body, pick(route.body));
+            heading.append(title, time); summary.append(heading); details.append(summary, body); list.append(details);
+          });
+          a.append(list);
+        }
         row.append(q, a); panel.append(row);
       });
       panel.classList.remove("in"); void panel.offsetWidth; panel.classList.add("in");

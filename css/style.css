@@ -288,6 +288,22 @@ body.lb-open { overflow: hidden; }
   .faq-q { padding-top: .45rem; }
 }
 
+/* Expandable travel options inside the FAQ */
+.faq-routes { display: grid; gap: .55rem; margin-top: 1.15rem; min-width: 0; }
+.faq-route { min-width: 0; border: 1px solid rgba(241, 220, 192, .26); border-radius: 12px; background: rgba(255, 250, 243, .04); }
+.faq-route[open] { background: rgba(255, 250, 243, .07); border-color: rgba(241, 220, 192, .55); }
+.faq-route summary { display: flex; align-items: center; justify-content: space-between; gap: .9rem; cursor: pointer; list-style: none; padding: .8rem 1rem; color: var(--text); border-radius: 12px; }
+.faq-route summary::-webkit-details-marker { display: none; }
+.faq-route summary::after { content: "+"; color: var(--accent); font-family: "Jost", sans-serif; font-size: 1.35rem; line-height: 1; flex: none; }
+.faq-route[open] summary::after { content: "−"; }
+.faq-route summary:hover { background: rgba(255, 250, 243, .05); }
+.faq-route summary:focus-visible { outline: 1px solid var(--accent); outline-offset: 3px; }
+.faq-route-heading { display: grid; gap: .18rem; min-width: 0; }
+.faq-route-title { font-size: 1.3rem; line-height: 1.2; }
+.faq-route-time { font-family: "Jost", sans-serif; font-size: .77rem; line-height: 1.45; color: var(--accent); }
+.faq-route-body { border-top: 1px solid rgba(241, 220, 192, .15); margin: 0 1rem; padding: .85rem 0 1rem; font-size: 1.2rem; }
+.faq-route-body a { font-size: 1.1rem; }
+
 /* ABOUT US: timeline. The layout reacts to the width of the timeline block (container query). */
 .about-intro { max-width: 620px; margin: 2rem auto 3.5rem; font-family: "Cormorant Garamond", Georgia, serif; font-size: clamp(1.35rem, 4vw, 1.8rem); line-height: 1.5; }
 .timeline-wrap { container-type: inline-size; width: min(100%, 860px); margin: 0 auto; text-align: left; }

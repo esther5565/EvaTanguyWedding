@@ -6,6 +6,8 @@
    - Questions are shown in CAPITALS automatically: write them normally.
    - Answers: a new line starts a new paragraph. For a link write
        [text shown](https://example.com)
+   - Optional routes: an array of expandable travel plans, each with a multilingual
+     title, time and body (body supports the same links as answers).
    - Anything in [square brackets] below is a PLACEHOLDER: replace it with your answer.
    - Optional: show a question only to some invitations, with the program keys
      from guests.js:      programs: ["full"],
@@ -18,10 +20,97 @@ const FAQ = [
       {
         q: { en: "How do I get to Girona?", es: "¿Cómo llego a Girona?", fr: "Comment venir à Girona ?" },
         a: {
-          en: "[Add how to get to Girona: nearest airports, trains from Barcelona, driving directions.]",
-          es: "[Añade cómo llegar a Girona: aeropuertos cercanos, trenes desde Barcelona, indicaciones en coche.]",
-          fr: "[Ajoutez comment venir à Girona : aéroports proches, trains depuis Barcelone, itinéraire en voiture.]",
+          "en": "There are three ways to reach Girona: by train, by car or by plane. Choose an option below to see how to get there. Times are approximate; airport transfers exclude the flight, baggage collection and any extra waiting. Check timetables for your travel dates.",
+          "fr": "Il y a trois façons de rejoindre Girona : en train, en voiture ou en avion. Choisissez une option ci-dessous pour voir l’itinéraire. Les durées sont indicatives ; les trajets depuis l’aéroport n’incluent ni le vol, ni la récupération des bagages, ni les éventuelles attentes supplémentaires. Vérifiez les horaires pour vos dates de voyage.",
+          "es": "Hay tres formas de llegar a Girona: en tren, en coche o en avión. Elige una opción para ver el itinerario. Los tiempos son aproximados; los traslados desde el aeropuerto no incluyen el vuelo, la recogida de equipaje ni posibles esperas adicionales. Consulta los horarios para tus fechas de viaje."
         },
+        routes: [
+          {
+            "title": {
+              "en": "By train",
+              "fr": "En train",
+              "es": "En tren"
+            },
+            "time": {
+              "en": "Barcelona: ~40 min · Paris: ~6 h",
+              "fr": "Barcelone : ~40 min · Paris : ~6 h",
+              "es": "Barcelona: ~40 min · París: ~6 h"
+            },
+            "body": {
+              "en": "From Barcelona Sants, take a high-speed train to Girona (about 40 min). A Media Distancia train takes about 1 h 20 min. Girona station is in the city centre.\nFrom France, some direct TGV INOUI trains from Paris Gare de Lyon stop at Girona (around 6 h).\n[Barcelona → Girona: trains and tickets](https://www.renfe.com/es/en) · [Paris → Girona: trains and tickets](https://www.sncf-connect.com/en-en/train/route/paris/girona)",
+              "fr": "Depuis Barcelona Sants, prenez un train à grande vitesse pour Girona (environ 40 min). Un train Media Distancia met environ 1 h 20. La gare de Girona se trouve en centre-ville.\nDepuis la France, certains TGV INOUI directs au départ de Paris-Gare-de-Lyon desservent Girona (environ 6 h).\n[Barcelone → Girona : trains et billets](https://www.renfe.com/es/en) · [Paris → Girona : trains et billets](https://www.sncf-connect.com/train/horaires/paris/gerone)",
+              "es": "Desde Barcelona Sants, toma un tren de alta velocidad a Girona (unos 40 min). Un tren de Media Distancia tarda aproximadamente 1 h 20 min. La estación de Girona está en el centro de la ciudad.\nDesde Francia, algunos TGV INOUI directos desde París-Gare de Lyon paran en Girona (unas 6 h).\n[Barcelona → Girona: trenes y billetes](https://www.renfe.com/es/es/experiencias/rutas/barcelona-girona) · [París → Girona: trenes y billetes](https://www.sncf-connect.com/es-es/tren/horarios/paris/girona)"
+            }
+          },
+          {
+            "title": {
+              "en": "By car",
+              "fr": "En voiture",
+              "es": "En coche"
+            },
+            "time": {
+              "en": "From Barcelona: ~1 h 15 min",
+              "fr": "Depuis Barcelone : ~1 h 15",
+              "es": "Desde Barcelona: ~1 h 15 min"
+            },
+            "body": {
+              "en": "Girona is easily reached via the AP-7 motorway from both Barcelona and France. From Barcelona city centre, allow around 1 h 15 min in light traffic.\n[Plan your drive from your starting point](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
+              "fr": "Girona est facilement accessible par l’autoroute AP-7, depuis Barcelone comme depuis la France. Depuis le centre de Barcelone, comptez environ 1 h 15 lorsque la circulation est fluide.\n[Calculer votre itinéraire depuis votre point de départ](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
+              "es": "Es fácil llegar a Girona por la autopista AP-7, tanto desde Barcelona como desde Francia. Desde el centro de Barcelona, calcula aproximadamente 1 h 15 min con poco tráfico.\n[Calcula la ruta desde tu punto de partida](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)"
+            }
+          },
+          {
+            "title": {
+              "en": "Fly to Girona (GRO)",
+              "fr": "Vol pour Girona (GRO)",
+              "es": "Vuelo a Girona (GRO)"
+            },
+            "time": {
+              "en": "Airport to city: ~15–30 min",
+              "fr": "Aéroport → ville : ~15–30 min",
+              "es": "Aeropuerto → ciudad: ~15–30 min"
+            },
+            "body": {
+              "en": "Girona-Costa Brava Airport is the closest airport, about 12 km from the city. If a flight is available from your departure city, this is the simplest option.\nTake a taxi or hire a car (about 15–20 min), or take the airport bus to Girona’s bus station (about 30 min).\n[See available flight routes](https://www.aena.es/en/girona-costa-brava/airlines-and-destinations/airport-destinations.html) · [Airport bus information](https://www.aena.es/en/girona-costa-brava/getting-there/bus.html)",
+              "fr": "L’aéroport de Girona-Costa Brava est le plus proche, à environ 12 km de la ville. Si un vol est proposé depuis votre ville de départ, c’est l’option la plus simple.\nPrenez un taxi ou louez une voiture (environ 15–20 min), ou prenez le bus jusqu’à la gare routière de Girona (environ 30 min).\n[Voir les liaisons aériennes](https://www.aena.es/en/girona-costa-brava/airlines-and-destinations/airport-destinations.html) · [Informations sur le bus](https://www.aena.es/en/girona-costa-brava/getting-there/bus.html)",
+              "es": "El aeropuerto de Girona-Costa Brava es el más cercano, a unos 12 km de la ciudad. Si hay un vuelo desde tu ciudad de origen, es la opción más sencilla.\nToma un taxi o alquila un coche (unos 15–20 min), o toma el autobús hasta la estación de autobuses de Girona (unos 30 min).\n[Consulta las rutas aéreas disponibles](https://www.aena.es/es/girona-costa-brava/aerolineas-y-destinos/destinos-aeropuerto.html) · [Información sobre el autobús](https://www.aena.es/es/girona-costa-brava/como-llegar/autobus.html)"
+            }
+          },
+          {
+            "title": {
+              "en": "Fly to Barcelona (BCN) + train",
+              "fr": "Vol pour Barcelone (BCN) + train",
+              "es": "Vuelo a Barcelona (BCN) + tren"
+            },
+            "time": {
+              "en": "Allow ~1 h 30 min–2 h 30 min",
+              "fr": "Prévoyez ~1 h 30–2 h 30",
+              "es": "Calcula ~1 h 30–2 h 30"
+            },
+            "body": {
+              "en": "Barcelona-El Prat offers a wider choice of flights. Once in arrivals, go to Terminal 2 (use the free shuttle if you land at T1).\nAirport T2 → take the R2 Nord train to Barcelona Sants → change to a high-speed train to Girona (about 40 min from Sants). Allow time for the connection and buy the intercity ticket in advance.\n[Airport train and shuttle](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/getting-there/trains.html) · [Book Barcelona → Girona](https://www.renfe.com/es/en)",
+              "fr": "L’aéroport de Barcelone-El Prat offre un choix de vols plus large. Une fois dans le hall des arrivées, rejoignez le terminal 2 (navette gratuite si vous arrivez au T1).\nAéroport T2 → prenez le train R2 Nord jusqu’à Barcelona Sants → prenez un train à grande vitesse pour Girona (environ 40 min depuis Sants). Prévoyez du temps pour la correspondance et réservez le billet à l’avance.\n[Train et navette de l’aéroport](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/getting-there/trains.html) · [Réserver Barcelone → Girona](https://www.renfe.com/es/en)",
+              "es": "El aeropuerto de Barcelona-El Prat ofrece una mayor variedad de vuelos. Una vez en llegadas, dirígete a la terminal 2 (lanzadera gratuita si llegas a la T1).\nAeropuerto T2 → toma el tren R2 Nord hasta Barcelona Sants → cambia a un tren de alta velocidad a Girona (unos 40 min desde Sants). Deja tiempo para el transbordo y compra el billete de larga distancia con antelación.\n[Tren y lanzadera del aeropuerto](https://www.aena.es/es/josep-tarradellas-barcelona-el-prat/como-llegar/tren.html) · [Reserva Barcelona → Girona](https://www.renfe.com/es/es/experiencias/rutas/barcelona-girona)"
+            }
+          },
+          {
+            "title": {
+              "en": "Fly to Barcelona (BCN) + rental car",
+              "fr": "Vol pour Barcelone (BCN) + voiture de location",
+              "es": "Vuelo a Barcelona (BCN) + coche de alquiler"
+            },
+            "time": {
+              "en": "Drive: ~1 h 20–1 h 30 min",
+              "fr": "Trajet : ~1 h 20–1 h 30",
+              "es": "Trayecto: ~1 h 20–1 h 30"
+            },
+            "body": {
+              "en": "Collect a rental car at Barcelona-El Prat Airport (T1 or T2), then drive to Girona via the AP-7. The airport is approximately 110 km away. Allow 1 h 20–1 h 30 min for the drive, plus time to collect the car and for traffic.\n[Rental cars at T1](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/car-hire/t1.html) · [Rental cars at T2](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/car-hire/t2.html) · [Driving directions](https://www.google.com/maps/dir/?api=1&origin=Barcelona%20El%20Prat%20Airport&destination=Girona%2C%20Spain&travelmode=driving)",
+              "fr": "Récupérez votre voiture de location à l’aéroport de Barcelone-El Prat (T1 ou T2), puis rejoignez Girona par l’AP-7. L’aéroport se trouve à environ 110 km. Comptez 1 h 20 à 1 h 30 de route, en plus du temps de récupération du véhicule et des éventuels ralentissements.\n[Location de voiture au T1](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/car-hire/t1.html) · [Location de voiture au T2](https://www.aena.es/en/josep-tarradellas-barcelona-el-prat/airport-services/car-hire/t2.html) · [Itinéraire en voiture](https://www.google.com/maps/dir/?api=1&origin=Barcelona%20El%20Prat%20Airport&destination=Girona%2C%20Spain&travelmode=driving)",
+              "es": "Recoge un coche de alquiler en el aeropuerto de Barcelona-El Prat (T1 o T2) y conduce a Girona por la AP-7. El aeropuerto está a unos 110 km. Calcula 1 h 20–1 h 30 min de conducción, más el tiempo de recogida del coche y posibles retenciones.\n[Alquiler de coches en T1](https://www.aena.es/es/josep-tarradellas-barcelona-el-prat/servicios-del-aeropuerto/alquiler-de-coches/t1.html) · [Alquiler de coches en T2](https://www.aena.es/es/josep-tarradellas-barcelona-el-prat/servicios-del-aeropuerto/alquiler-de-coches/t2.html) · [Ruta en coche](https://www.google.com/maps/dir/?api=1&origin=Barcelona%20El%20Prat%20Airport&destination=Girona%2C%20Spain&travelmode=driving)"
+            }
+          }
+        ],
       },
       {
         q: { en: "Where should I stay?", es: "¿Dónde me alojo?", fr: "Où loger ?" },
