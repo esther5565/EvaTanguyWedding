@@ -706,21 +706,43 @@
     if (!raf) raf = requestAnimationFrame(scrubLoop);
   }
 
+  let entering = false;
   function enter(animate) {
     lang = I18N[guest.lang] ? guest.lang : DEFAULT_LANG;
     render();
     site.classList.add("on");
-    if (!animate) {
-      site.classList.add("instant", "reveal");
-      gate.hidden = true; body.classList.add("entered"); return;
+    function finish() {
+      gate.hidden = true; body.classList.add("entered");
+      if (animate) {
+        const heading = site.querySelector(".hero h1");
+        if (heading) { heading.tabIndex = -1; heading.focus({ preventScroll: true }); }
+      }
     }
-    gate.classList.add("lift");
+    if (!animate || matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      site.classList.add("instant", "reveal");
+      finish(); return;
+    }
+    // Reveal the original photo-frame/video animation beneath the folded paper;
+    // the existing form is never copied and cannot be submitted twice while opening.
+    document.activeElement?.blur();
+    gate.inert = true;
     requestAnimationFrame(() => requestAnimationFrame(() => site.classList.add("reveal")));
-    setTimeout(() => { gate.hidden = true; body.classList.add("entered"); }, 1500);
+    try {
+      if (typeof unfoldWeddingLetter === "function" && unfoldWeddingLetter(gate, finish)) return;
+    } catch (error) {
+      const layer = $("letter-transition");
+      if (layer) layer.hidden = true;
+      gate.classList.remove("unsealing");
+      console.warn("Invitation animation unavailable; using the standard opening.", error);
+    }
+    // A safe fallback if the enhancement failed to load.
+    gate.classList.add("lift");
+    setTimeout(finish, 1500);
   }
 
   $("login").addEventListener("submit", e => {
     e.preventDefault();
+    if (entering) return;
     const form = e.currentTarget, g = findGuest($("firstname").value, $("surname").value);
     if (!g) {
       $("error").hidden = false;
@@ -728,6 +750,7 @@
       return;
     }
     $("error").hidden = true;
+    entering = true;
     guest = g;
     try { localStorage.setItem(KEY, JSON.stringify({ first: g.first, last: g.last })); } catch (_) {}
     enter(true);

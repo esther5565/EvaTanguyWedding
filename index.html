@@ -11,6 +11,7 @@
 <link rel="preload" as="image" href="photos/01.jpg">
 <link rel="stylesheet" href="css/style.css?v=program-transport-v1">
 <link rel="stylesheet" href="css/invitation.css?v=invitation-v1">
+<link rel="stylesheet" href="css/letter.css?v=unfold-v1">
 </head>
 <body data-page="home">
 
@@ -39,7 +40,7 @@
   </div>
   <div class="gate-main">
     <div class="invitation-card">
-    <div class="monogram" aria-hidden="true"><span class="name-eva">e</span><span class="name-amp">&amp;</span><span class="name-tanguy">t</span></div>
+    <div class="monogram" aria-hidden="true"><span class="name-eva">e</span><span class="name-amp" id="gate-monogram-amp">&amp;</span><span class="name-tanguy">t</span></div>
     <h1><span class="name-eva">Eva</span> <span class="name-amp">&amp;</span> <span class="name-tanguy">Tanguy</span></h1>
     <p class="where" data-i18n="where">Mas Batlle, Girona · September 25th</p>
 
@@ -64,8 +65,18 @@
   </div>
 </div>
 
+<div class="letter-transition" id="letter-transition" aria-hidden="true" hidden>
+  <div class="letter-paper">
+    <div class="letter-leaf letter-leaf-left"></div>
+    <div class="letter-leaf letter-leaf-right"></div>
+  </div>
+  <canvas class="letter-cords" id="letter-cords"></canvas>
+  <span class="letter-amp">&amp;</span>
+</div>
+
 <script src="js/guests.js"></script>
 <script src="js/i18n.js?v=mas-batlle-v1"></script>
-<script src="js/main.js?v=invitation-v1"></script>
+<script src="js/letter.js?v=unfold-v1"></script>
+<script src="js/main.js?v=unfold-v1"></script>
 </body>
 </html>
