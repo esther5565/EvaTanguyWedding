@@ -4,12 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Eva &amp; Tanguy – Mas Batlle, Girona, 25 September</title>
-<link rel="preload" href="fonts/cormorant-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/invitation-serif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/invitation-serif-italic.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/cormorant-300-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/jost-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="photos/01.jpg">
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=program-transport-v1">
+<link rel="stylesheet" href="css/invitation.css?v=invitation-v1">
 </head>
 <body data-page="home">
 
@@ -22,7 +23,7 @@
   <main>
     <section class="hero">
       <p class="welcome" id="welcome"></p>
-      <h1>Eva <span>&amp;</span> Tanguy</h1>
+      <h1><span class="name-eva">Eva</span> <span class="name-amp">&amp;</span> <span class="name-tanguy">Tanguy</span></h1>
       <p class="where" data-i18n="where">Mas Batlle, Girona · September 25th</p>
       <button class="cue" id="cue" type="button" data-i18n="scroll">Scroll</button>
     </section>
@@ -37,7 +38,9 @@
     <div class="slide"></div><div class="slide"></div><div class="slide"></div><div class="slide"></div><div class="slide"></div><div class="slide"></div>
   </div>
   <div class="gate-main">
-    <h1>Eva <span>&amp;</span> Tanguy</h1>
+    <div class="invitation-card">
+    <div class="monogram" aria-hidden="true"><span class="name-eva">e</span><span class="name-amp">&amp;</span><span class="name-tanguy">t</span></div>
+    <h1><span class="name-eva">Eva</span> <span class="name-amp">&amp;</span> <span class="name-tanguy">Tanguy</span></h1>
     <p class="where" data-i18n="where">Mas Batlle, Girona · September 25th</p>
 
     <div class="countdown" role="timer" aria-label="Countdown">
@@ -47,7 +50,7 @@
       <div><b id="cd-s">00</b><small data-i18n="cd.sec">Sec</small></div>
     </div>
 
-    <div class="divider"></div>
+    <div class="divider" aria-hidden="true"></div>
 
     <form id="login" novalidate>
       <label for="firstname" data-i18n="firstname">Name</label>
@@ -57,11 +60,12 @@
       <p class="error" id="error" role="alert" data-i18n="error" hidden>We can’t find that name. Please use the name written on your invitation.</p>
       <button type="submit" data-i18n="enter">Enter</button>
     </form>
+    </div>
   </div>
 </div>
 
 <script src="js/guests.js"></script>
 <script src="js/i18n.js?v=mas-batlle-v1"></script>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=invitation-v1"></script>
 </body>
 </html>

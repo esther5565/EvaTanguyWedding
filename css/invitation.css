@@ -1,0 +1,270 @@
+/* Eva & Tanguy — invitation stationery theme.
+   The structural rules, gallery behaviour and home animations live in style.css. */
+@font-face {
+  font-family: "Invitation Serif";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/invitation-serif-regular.woff") format("woff");
+}
+@font-face {
+  font-family: "Invitation Serif";
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/invitation-serif-italic.woff") format("woff");
+}
+
+:root, :root:not([data-theme="light"]), :root[data-theme="dark"] {
+  color-scheme: light;
+  --paper: #f5efe5;
+  --paper-light: #fbf7f0;
+  --paper-shade: #ebe0d2;
+  --grain: url("../assets/invitation-grain.webp");
+  --ink: #342d2a;
+  --muted: #68594f;
+  --plum: #793259;
+  --teal: #285d69;
+  --rust: #a24930;
+  --line: #d7c6b7;
+  --line-strong: #ad9684;
+  --white: #fffaf3;
+  --error: #9e322e;
+  --text: var(--ink);
+  --accent: var(--teal);
+  --page-bg: var(--paper);
+  --field-bg: var(--paper-light);
+  --field-border: var(--line-strong);
+  --overlay: rgba(32, 24, 21, .22);
+  --serif: "Invitation Serif", Georgia, serif;
+  --script: "Cormorant Garamond", "Invitation Serif", Georgia, serif;
+  --sans: "Jost", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  background-color: var(--paper);
+  background-image: var(--grain);
+  color: var(--ink);
+  font-family: var(--serif);
+  font-weight: 400;
+  line-height: 1.65;
+}
+h1, h2, .where, .brand, .countdown b { font-family: var(--serif); }
+h1, h2, .brand { font-style: italic; font-weight: 400; }
+button, input, nav, .welcome, .countdown small, .note, .fab-hint, .toast { font-family: var(--sans); font-weight: 400; }
+button { background: var(--teal); color: var(--white); border: 1px solid var(--teal); border-radius: 6px; letter-spacing: .095em; }
+button:hover { background: #204b55; border-color: #204b55; }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--teal); outline-offset: 4px; }
+input { background: var(--paper-light); border: 1px solid var(--line-strong); color: var(--ink); border-radius: 6px; letter-spacing: .035em; backdrop-filter: none; -webkit-backdrop-filter: none; }
+input::placeholder { color: var(--muted); text-transform: none; letter-spacing: .06em; font-size: .92rem; }
+input:focus { background: #fffdf8; border-color: var(--teal); outline: 2px solid rgba(40, 93, 105, .22); outline-offset: 2px; }
+.error, .rsvp .error, .note.err { color: var(--error); }
+
+/* The invitation's three-colour identity. */
+.name-eva { color: var(--plum); }
+.name-amp { color: var(--teal); }
+.name-tanguy { color: var(--rust); }
+h1 .name-eva, h1 .name-tanguy { padding: 0; font-style: inherit; }
+h1 .name-amp { padding: 0 .025em; font-style: inherit; color: var(--teal); }
+.monogram {
+  display: flex; align-items: baseline; justify-content: center;
+  font-family: var(--script); font-size: 4.35rem; font-style: italic; font-weight: 300;
+  line-height: .95; letter-spacing: -.075em; margin: 0 auto .95rem;
+}
+.monogram .name-amp { font-size: 1.2em; margin: 0 .035em 0 -.03em; }
+.monogram .name-tanguy { margin-left: -.035em; }
+.divider {
+  position: relative; display: grid; place-items: center; width: 7rem; height: 1.6rem;
+  background: linear-gradient(var(--line), var(--line)) left center / 2rem 1px no-repeat,
+              linear-gradient(var(--line), var(--line)) right center / 2rem 1px no-repeat;
+  opacity: 1; margin: 1.45rem auto;
+}
+.divider::before {
+  content: "∞"; display: block; color: var(--teal); font-family: var(--script);
+  font-style: italic; font-weight: 300; line-height: 1; font-size: 2.45rem;
+}
+
+/* The landing photo carousel stays behind a paper invitation. */
+.carousel::after { background: linear-gradient(135deg, rgba(32, 24, 21, .28), rgba(32, 24, 21, .12)); }
+.gate-main { padding: clamp(1rem, 3vw, 2rem); text-shadow: none; }
+.invitation-card {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: min(100%, 35rem); padding: clamp(1.35rem, 4vw, 2.65rem) clamp(1.25rem, 5vw, 3.2rem);
+  background-color: var(--paper); background-image: var(--grain);
+  border: 1px solid var(--line); box-shadow: 0 16px 70px rgba(28, 20, 15, .28);
+  color: var(--ink); position: relative; isolation: isolate;
+}
+.invitation-card::before {
+  position: absolute; content: ""; z-index: -1; inset: .45rem;
+  border: 1px solid rgba(173, 150, 132, .42); pointer-events: none;
+}
+.invitation-card h1 { font-size: clamp(2.4rem, 6.8vw, 4rem); line-height: 1.12; white-space: normal; }
+.invitation-card .where { color: var(--muted); font-style: italic; font-size: clamp(.98rem, 2.8vw, 1.2rem); letter-spacing: .025em; margin: .75rem 0 0; line-height: 1.5; }
+.countdown { gap: clamp(.65rem, 3.3vw, 1.3rem); margin: 1.3rem 0 0; max-width: 100%; }
+.countdown div { min-width: 0; }
+.countdown b { color: var(--teal); font-family: var(--serif); font-size: clamp(1.3rem, 4.6vw, 2.05rem); font-weight: 400; line-height: 1.15; }
+.countdown small { margin-top: .2rem; color: var(--muted); letter-spacing: .1em; font-size: .68rem; }
+.invitation-card .divider { margin: 1.15rem auto .85rem; }
+#login { width: min(100%, 23rem); gap: .65rem; }
+#login input { padding: .8rem 1rem; }
+#login button { padding: .85rem 1rem; }
+
+/* The animated home hero still has a photographic, high-contrast treatment. */
+.hero {
+  --text: #fffaf3; --accent: #cde5e4;
+  color: var(--text); text-shadow: 0 2px 20px rgba(10, 7, 5, .65);
+}
+.hero h1 { font-size: clamp(2.8rem, 10vw, 6.1rem); line-height: 1.08; }
+.hero .name-eva { color: #f1d0df; }
+.hero .name-amp { color: #cce4e5; }
+.hero .name-tanguy { color: #f6cfb8; }
+.hero .where { font-style: italic; letter-spacing: .035em; font-size: clamp(1.15rem, 4vw, 1.7rem); margin-top: 1rem; }
+.hero .welcome { color: #fffaf3; letter-spacing: .18em; }
+.hero .cue { color: #fffaf3; background: transparent; border: 0; letter-spacing: .18em; }
+.hero .cue:focus-visible { outline-color: #fffaf3; }
+.hero .cue::after { border-color: #cde5e4; }
+.bg::after { background: linear-gradient(180deg, rgba(20, 15, 13, .58), rgba(20, 15, 13, .13) 46%, rgba(20, 15, 13, .52)); }
+.wipe { background: var(--paper); }
+
+/* Consistent stationery-coloured navigation across every page. */
+.top, body:not([data-page="home"]) .top {
+  background-color: var(--paper-light);
+  background-image: var(--grain);
+  border-bottom: 1px solid var(--line);
+  box-shadow: 0 2px 12px rgba(58, 38, 29, .045);
+  padding: calc(env(safe-area-inset-top, 0px) + .82rem) clamp(1rem, 4vw, 3rem) .82rem;
+  gap: .55rem 1.8rem;
+}
+body:not([data-page="home"]) .top { position: sticky; top: 0; }
+.brand { color: var(--ink); font-size: clamp(1.25rem, 2.5vw, 1.5rem); line-height: 1.25; white-space: nowrap; }
+.brand:hover { text-decoration: none; }
+nav { gap: .35rem 1.35rem; }
+nav a { color: var(--ink); opacity: 1; font-size: .81rem; font-weight: 400; letter-spacing: .08em; line-height: 1.45; }
+nav a:hover { color: var(--teal); }
+nav a[aria-current] { color: var(--plum); border-color: var(--plum); }
+@media (max-width: 640px) {
+  .top, body:not([data-page="home"]) .top { padding: calc(env(safe-area-inset-top, 0px) + .65rem) .8rem .65rem; gap: .4rem; }
+  nav { gap: .2rem .85rem; }
+  nav a { font-size: .73rem; letter-spacing: .055em; padding: .32rem 0; }
+  .hero { padding-top: clamp(8.7rem, 21vh, 12rem); }
+}
+
+/* Inside pages feel like the interior of the printed invitation. */
+.page {
+  min-height: calc(100vh - 4.2rem); min-height: calc(100svh - 4.2rem);
+  padding: clamp(2.8rem, 7vw, 5.2rem) 1.25rem 4rem;
+  background-color: var(--paper); background-image: var(--grain);
+}
+.page h2 {
+  color: var(--plum); font-family: var(--serif); font-style: italic; font-weight: 400;
+  font-size: clamp(2.35rem, 5.8vw, 4.25rem); letter-spacing: -.025em; line-height: 1.18;
+}
+.page .divider { margin: 1.25rem auto 1.65rem; }
+.page.wide { padding-bottom: 11.5rem; }
+.event-date { color: var(--muted); font-family: var(--serif); font-size: clamp(1.06rem, 3.7vw, 1.5rem); letter-spacing: 0; }
+.event-place, .event-place:visited { color: var(--teal); border-bottom-color: var(--line-strong); font-family: var(--sans); font-size: .9rem; letter-spacing: .035em; text-transform: none; }
+.event-place:hover, .event-place:focus-visible { color: var(--plum); border-bottom-color: var(--plum); }
+.program { max-width: 35rem; }
+.program li, .program-transport { border-color: var(--line); }
+.program .time { font-family: var(--serif); font-size: 1.28rem; color: var(--rust); font-weight: 400; }
+.program .event { font-family: var(--serif); font-size: 1.28rem; color: var(--ink); }
+.program-transport { max-width: 35rem; }
+.program-transport h3 { font-family: var(--serif); font-style: italic; font-size: 1.25rem; letter-spacing: 0; text-transform: none; color: var(--plum); }
+.program-transport p { font-family: var(--serif); font-size: 1.06rem; line-height: 1.7; }
+
+/* RSVP — a quiet paper reply card. */
+.rsvp {
+  width: min(100%, 34rem); margin-top: 1.9rem; padding: clamp(1.4rem, 5vw, 2.4rem);
+  background-color: var(--paper-light); background-image: var(--grain); border: 1px solid var(--line);
+  box-shadow: 0 8px 26px rgba(62, 42, 30, .055); gap: 1.85rem;
+}
+.rsvp legend { font-family: var(--serif); font-style: italic; color: var(--ink); font-size: clamp(1.3rem, 4.3vw, 1.7rem); line-height: 1.4; }
+.choice { background: var(--paper-light); color: var(--teal); border: 1px solid var(--teal); max-width: 190px; }
+.choice:hover { color: var(--teal); background: #e5eeec; border-color: var(--teal); }
+.choice[aria-pressed="true"], .choice[aria-pressed="true"]:hover { background: var(--plum); color: var(--white); border-color: var(--plum); }
+.rsvp .submit { background: var(--teal); color: var(--white); }
+.rsvp .submit:hover { background: #204b55; }
+.thanks p { font-family: var(--serif); font-style: italic; color: var(--plum); font-size: clamp(1.3rem, 4.3vw, 1.7rem); }
+.link, .link:hover { background: none; color: var(--teal); border: 0; letter-spacing: .065em; }
+
+/* FAQ — retain the disclosure controls, give the information a paper-like hierarchy. */
+.faq { max-width: 61rem; margin-top: 1.85rem; }
+.faq-tabs { gap: .4rem 1.7rem; margin-bottom: 1.9rem; }
+.faq-tab, .faq-tab:hover { font-family: var(--sans); font-weight: 400; font-size: .84rem; letter-spacing: .09em; color: var(--muted); opacity: 1; }
+.faq-tab:hover { color: var(--teal); }
+.faq-tab[aria-selected="true"] { color: var(--plum); border-color: var(--plum); }
+.faq-row { border-color: var(--line); }
+.faq-row:last-child { border-color: var(--line); }
+.faq-q { font-family: var(--serif); font-style: italic; font-size: 1.17rem; letter-spacing: 0; line-height: 1.45; text-transform: none; color: var(--plum); }
+.faq-a { font-family: var(--serif); font-size: 1.06rem; line-height: 1.75; }
+.faq-a a { color: var(--teal); text-decoration-color: var(--teal); font-weight: 400; }
+.faq-a a:hover { color: var(--plum); }
+.faq-fold-preview { font-family: var(--serif); font-size: 1.03rem; color: var(--muted); }
+.faq-fold > summary::after { color: var(--teal); }
+.faq-route, .faq-weather {
+  border: 1px solid var(--line); background-color: var(--paper-light); background-image: var(--grain);
+  border-radius: 8px;
+}
+.faq-route[open] { background-color: #fffcf5; border-color: var(--teal); }
+.faq-route summary { color: var(--ink); border-radius: 8px; }
+.faq-route summary:hover { background: rgba(40, 93, 105, .055); }
+.faq-route summary::after { color: var(--teal); }
+.faq-route-title { font-family: var(--serif); font-style: italic; font-size: 1.13rem; }
+.faq-route-body { font-family: var(--serif); border-color: var(--line); font-size: 1rem; line-height: 1.65; }
+.faq-route-body a { font-size: inherit; }
+.faq-stay-group-title { color: var(--plum); }
+.faq-route-time, .faq-stay-distance, .faq-stay-price { color: var(--teal); font-size: .85rem; }
+.faq-stay-rating { color: var(--rust); font-size: .85rem; }
+.faq-stay-contact { color: var(--muted); font-size: .83rem; }
+.faq-stay-description { font-size: 1rem; line-height: 1.5; }
+.faq-stay-actions a.faq-stay-action { color: var(--teal); border-color: var(--line-strong); border-radius: 4px; }
+.faq-stay-actions a.faq-stay-action:hover { background: #e5eeec; }
+.faq-weather-date { color: var(--plum); }
+.faq-weather-title { color: var(--ink); font-style: italic; font-size: 1.2rem; }
+.faq-weather-stat { border-color: var(--line); background: rgba(255, 255, 255, .33); }
+.faq-weather-stat-value { color: var(--teal); font-size: 1.6rem; }
+.faq-weather .faq-weather-condition { font-size: 1.08rem; }
+.faq-weather .faq-weather-status, .faq-weather .faq-weather-source { color: var(--muted); font-size: .8rem; opacity: 1; }
+
+/* Memories and our story keep their original photography and interactions. */
+.tile, .tile:hover, .tile.skel { background: var(--paper-shade); }
+.fab { background: var(--teal); border: 1px solid var(--teal); box-shadow: 0 9px 28px rgba(40, 93, 105, .24); }
+.fab::before, .fab::after { background: var(--white); }
+.fab:hover { background: #204b55; border-color: #204b55; }
+.fab-hint { color: var(--ink); background: var(--paper-light); border: 1px solid var(--line); }
+.toast { background: var(--teal); color: var(--white); border-color: var(--teal); border-radius: 6px; }
+.toast.err { background: #9e322e; border-color: #9e322e; }
+.toast a { color: var(--white); }
+.dl-all, .dl-all:hover { color: var(--teal); background: var(--paper-light); border-color: var(--teal); border-radius: 5px; letter-spacing: .08em; }
+.dl-all:hover { background: #e5eeec; }
+.lightbox { --text: #fffaf3; --field-border: rgba(255, 250, 243, .55); --field-bg: rgba(255, 250, 243, .14); color: var(--text); }
+.lightbox .lb-btn, .lightbox .lb-btn:hover { color: var(--text); border-color: var(--field-border); font-family: var(--script); }
+.lightbox .lb-btn:focus-visible { outline-color: var(--white); }
+.about-intro, .about-end { font-family: var(--serif); font-style: italic; color: var(--ink); font-size: clamp(1.18rem, 3.7vw, 1.55rem); line-height: 1.7; }
+.about-end { color: var(--plum); }
+.timeline::before, .bubble::after { background: var(--line-strong); }
+.dot { background: var(--teal); box-shadow: 0 0 0 5px var(--paper); }
+.stop-photo { border-color: var(--line-strong); background: var(--paper-shade); }
+.bubble { background-color: var(--paper-light); background-image: var(--grain); border-color: var(--line); border-radius: 10px; }
+.stop-title { font-family: var(--serif); font-style: italic; font-size: clamp(1.05rem, 2.5vw, 1.3rem); font-weight: 400; line-height: 1.4; color: var(--ink); }
+.stop-sub { font-family: var(--sans); color: var(--muted); font-size: .8rem; letter-spacing: .06em; }
+.stat { background: var(--paper-light); border-color: var(--line); border-radius: 8px; }
+.stat b { font-family: var(--serif); font-size: 1.55rem; font-weight: 400; color: var(--rust); line-height: 1.25; }
+.stat span { font-family: var(--sans); color: var(--teal); font-size: .74rem; letter-spacing: .09em; }
+.stop:last-child .bubble { background: var(--teal); border-color: var(--teal); color: var(--white); }
+.stop:last-child .stop-title { color: var(--white); }
+.stop:last-child .stop-sub { color: #e0eeec; }
+.stop:last-child .dot { background: var(--rust); }
+
+@media (max-width: 380px) {
+  .invitation-card { padding: 1.25rem 1rem; }
+  .monogram { font-size: 3.7rem; margin-bottom: .7rem; }
+  .countdown small { font-size: .6rem; letter-spacing: .055em; }
+  .page { padding-right: 1rem; padding-left: 1rem; }
+  .rsvp { padding: 1.15rem; }
+  .faq-tabs { gap: .3rem .85rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page > *, .faq-panel.in { animation: none; }
+  button, input, nav a { transition: none; }
+}

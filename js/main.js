@@ -50,7 +50,7 @@
 
   function renderHeader() {
     const el = $("top"); if (!el) return;
-    el.innerHTML = '<a class="brand" href="index.html">Eva &amp; Tanguy</a><nav aria-label="Main">' +
+    el.innerHTML = '<a class="brand" href="index.html"><span class="name-eva">Eva</span> <span class="name-amp">&amp;</span> <span class="name-tanguy">Tanguy</span></a><nav aria-label="Main">' +
       NAV.map(([k, href]) => `<a href="${href}"${k === page ? ' aria-current="page"' : ""}>${t("nav." + k)}</a>`).join("") + "</nav>";
   }
 

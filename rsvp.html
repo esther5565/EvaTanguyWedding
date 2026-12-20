@@ -4,17 +4,18 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>RSVP – Eva &amp; Tanguy</title>
-<link rel="preload" href="fonts/cormorant-300.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/invitation-serif-regular.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/invitation-serif-italic.woff" as="font" type="font/woff" crossorigin>
 <link rel="preload" href="fonts/cormorant-300-italic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="fonts/jost-300.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/jost-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=program-transport-v1">
+<link rel="stylesheet" href="css/invitation.css?v=invitation-v1">
 </head>
 <body data-page="rsvp" data-guard>
 <header class="top" id="top"></header>
 <main class="page">
   <h2 data-i18n="nav.rsvp">RSVP</h2>
-  <div class="divider"></div>
+  <div class="divider" aria-hidden="true"></div>
   <p class="event-date" id="rsvp-deadline"></p>
 
   <form class="rsvp" id="rsvp-form" novalidate>
@@ -54,6 +55,6 @@
 <script src="js/guests.js"></script>
 <script src="js/i18n.js"></script>
 <script src="js/settings.js"></script>
-<script src="js/main.js?v=rsvp-deadline-v1"></script>
+<script src="js/main.js?v=invitation-v1"></script>
 </body>
 </html>
