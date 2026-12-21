@@ -37,7 +37,7 @@ function renderWeddingWeather(container, lang, wedding, venue) {
       checked: date => "Previsión consultada el " + date + " (hora de Girona). Se actualiza cada 30 minutos mientras esta sección esté abierta. La previsión puede cambiar.",
       rain: n => "Probabilidad horaria máxima de precipitación: " + n + " %",
       climateSource: "AEMET · Aeropuerto de Girona, 1981–2010 (redondeado)",
-      forecastSource: "Open-Meteo (redondeado)", conditions: ["Cielo despejado", "Mayormente despejado", "Parcialmente nuboso", "Cubierto", "Niebla", "Llovizna", "Llovizna engelante", "Lluvia", "Lluvia engelante", "Nieve", "Chubascos de lluvia", "Chubascos de nieve", "Tormentas"],
+      forecastSource: "Open-Meteo (redondeado)", conditions: ["Cielo despejado", "Poco nuboso", "Parcialmente nuboso", "Cubierto", "Niebla", "Llovizna", "Llovizna engelante", "Lluvia", "Lluvia engelante", "Nieve", "Chubascos de lluvia", "Chubascos de nieve", "Tormentas"],
     },
   };
   const labels = translations[lang] || translations.en;
