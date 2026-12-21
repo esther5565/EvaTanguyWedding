@@ -32,8 +32,8 @@ const I18N = {
     "moments.limitLeft": "Thank you! Only {max} photos can be added at a time. Photos not added: {n}. Please select them again.",
     "faq.topics": "Topics",
     "program.maps": "Open in Google Maps",
-    "program.transport.title": "Transport from Girona",
-    "program.transport.info": "Wedding buses will be available from Girona to Finca Mas Batlle on the day. We’ll share the departure times and pick-up locations here once they’re confirmed.",
+    "program.transport.title": "Wedding-day transport",
+    "program.transport.info": "On our wedding day, we’ll provide complimentary buses from Girona to Finca Mas Batlle and back to Girona. We’ll share the departure times and pick-up locations here once they’re confirmed.",
   },
   es: {
     "nav.rsvp": "RSVP", "nav.program": "Programa", "nav.qa": "Preguntas frecuentes", "nav.moments": "Momentos", "nav.about-us": "Sobre nosotros",
@@ -67,8 +67,8 @@ const I18N = {
     "moments.limitLeft": "¡Gracias! Solo se pueden añadir {max} fotos a la vez. Fotos sin añadir: {n}. Vuelve a seleccionarlas.",
     "faq.topics": "Temas",
     "program.maps": "Abrir en Google Maps",
-    "program.transport.title": "Transporte desde Girona",
-    "program.transport.info": "El día de la boda habrá autobuses desde Girona hasta la Finca Mas Batlle. Publicaremos aquí los horarios de salida y los puntos de recogida cuando estén confirmados.",
+    "program.transport.title": "Transporte el día de la boda",
+    "program.transport.info": "El día de la boda, pondremos a vuestra disposición autobuses de ida y vuelta entre Girona y la Finca Mas Batlle, sin coste para vosotros. Publicaremos aquí los horarios de salida y los puntos de recogida cuando estén confirmados.",
   },
   fr: {
     "nav.rsvp": "RSVP", "nav.program": "Programme", "nav.qa": "FAQ", "nav.moments": "Moments", "nav.about-us": "À propos de nous",
@@ -102,7 +102,7 @@ const I18N = {
     "moments.limitLeft": "Merci\u00a0! Seules {max} photos peuvent être ajoutées à la fois. Photos non ajoutées\u00a0: {n}. Veuillez les sélectionner à nouveau.",
     "faq.topics": "Thèmes",
     "program.maps": "Ouvrir dans Google Maps",
-    "program.transport.title": "Transport depuis Girona",
-    "program.transport.info": "Des navettes seront disponibles depuis Girona jusqu’à la Finca Mas Batlle le jour du mariage. Nous indiquerons ici les horaires de départ et les points de rendez-vous dès qu’ils seront confirmés.",
+    "program.transport.title": "Transport le jour du mariage",
+    "program.transport.info": "Le jour du mariage, nous mettrons à votre disposition des navettes gratuites pour l’aller-retour entre Girona et la Finca Mas Batlle. Nous indiquerons ici les horaires de départ et les points de rendez-vous dès qu’ils seront confirmés.",
   },
 };
