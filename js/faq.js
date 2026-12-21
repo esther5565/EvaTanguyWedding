@@ -24,9 +24,9 @@ const FAQ = [
       {
         q: { en: "How do I get to Girona?", es: "¿Cómo llego a Girona?", fr: "Comment venir à Girona ?" },
         a: {
-          "en": "There are three ways to reach Girona: by train, by car or by plane. Choose an option below to see how to get there. Times are approximate; airport transfers exclude the flight, baggage collection and any extra waiting. Check timetables for your travel dates.",
-          "fr": "Il y a trois façons de rejoindre Girona : en train, en voiture ou en avion. Choisissez une option ci-dessous pour voir l’itinéraire. Les durées sont indicatives ; les trajets depuis l’aéroport n’incluent ni le vol, ni la récupération des bagages, ni les éventuelles attentes supplémentaires. Vérifiez les horaires pour vos dates de voyage.",
-          "es": "Hay tres formas de llegar a Girona: en tren, en coche o en avión. Elige una opción para ver el itinerario. Los tiempos son aproximados; los traslados desde el aeropuerto no incluyen el vuelo, la recogida de equipaje ni posibles esperas adicionales. Consulta los horarios para tus fechas de viaje."
+          "en": "There are three ways to reach Girona: by train, by car or by plane. Choose an option below to see how to get there. Airport transfers exclude the flight, baggage collection and any extra waiting. Check timetables for your travel dates.",
+          "fr": "Il y a trois façons de rejoindre Girona : en train, en voiture ou en avion. Choisissez une option ci-dessous pour voir l’itinéraire. Les trajets depuis l’aéroport n’incluent ni le vol, ni la récupération des bagages, ni les éventuelles attentes supplémentaires. Vérifiez les horaires pour vos dates de voyage.",
+          "es": "Hay tres formas de llegar a Girona: en tren, en coche o en avión. Elige una opción para ver el itinerario. Los traslados desde el aeropuerto no incluyen el vuelo, la recogida de equipaje ni posibles esperas adicionales. Consulta los horarios para tus fechas de viaje."
         },
         routes: [
           {
@@ -36,14 +36,14 @@ const FAQ = [
               "es": "En tren"
             },
             "time": {
-              "en": "Barcelona: ~40 min · Paris: ~6 h",
-              "fr": "Barcelone : ~40 min · Paris : ~6 h",
-              "es": "Barcelona: ~40 min · París: ~6 h"
+              "en": "Estació de Girona",
+              "fr": "Estació de Girona",
+              "es": "Estació de Girona"
             },
             "body": {
-              "en": "From Barcelona Sants, take a high-speed train to Girona (about 40 min). A Media Distancia train takes about 1 h 20 min. Girona station is in the city centre.\nFrom France, some direct TGV INOUI trains from Paris Gare de Lyon stop at Girona (around 6 h).\n[Barcelona → Girona: trains and tickets](https://www.renfe.com/es/en) · [Paris → Girona: trains and tickets](https://www.sncf-connect.com/en-en/train/route/paris/girona)",
-              "fr": "Depuis Barcelona Sants, prenez un train à grande vitesse pour Girona (environ 40 min). Un train Media Distancia met environ 1 h 20. La gare de Girona se trouve en centre-ville.\nDepuis la France, certains TGV INOUI directs au départ de Paris-Gare-de-Lyon desservent Girona (environ 6 h).\n[Barcelone → Girona : trains et billets](https://www.renfe.com/es/en) · [Paris → Girona : trains et billets](https://www.sncf-connect.com/train/horaires/paris/gerone)",
-              "es": "Desde Barcelona Sants, toma un tren de alta velocidad a Girona (unos 40 min). Un tren de Media Distancia tarda aproximadamente 1 h 20 min. La estación de Girona está en el centro de la ciudad.\nDesde Francia, algunos TGV INOUI directos desde París-Gare de Lyon paran en Girona (unas 6 h).\n[Barcelona → Girona: trenes y billetes](https://www.renfe.com/es/es/experiencias/rutas/barcelona-girona) · [París → Girona: trenes y billetes](https://www.sncf-connect.com/es-es/tren/horarios/paris/girona)"
+              "en": "Girona’s railway station, Estació de Girona, is located in the city centre and is served by trains from France and Spain.\n[Barcelona → Girona: trains and tickets](https://www.renfe.com/es/en) · [Paris → Girona: trains and tickets](https://www.sncf-connect.com/en-en/train/route/paris/girona)",
+              "fr": "La gare de Girona (Estació de Girona) se trouve en centre-ville et est desservie par des trains en provenance de France et d’Espagne.\n[Barcelone → Girona : trains et billets](https://www.renfe.com/es/en) · [Paris → Girona : trains et billets](https://www.sncf-connect.com/train/horaires/paris/gerone)",
+              "es": "La estación de tren de Girona (Estació de Girona) está en el centro de la ciudad y recibe trenes procedentes de Francia y España.\n[Barcelona → Girona: trenes y billetes](https://www.renfe.com/es/es/experiencias/rutas/barcelona-girona) · [París → Girona: trenes y billetes](https://www.sncf-connect.com/es-es/tren/horarios/paris/girona)"
             }
           },
           {
