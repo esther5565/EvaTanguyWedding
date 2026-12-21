@@ -53,14 +53,14 @@ const FAQ = [
               "es": "En coche"
             },
             "time": {
-              "en": "From Barcelona: ~1 h 15 min",
-              "fr": "Depuis Barcelone : ~1 h 15",
-              "es": "Desde Barcelona: ~1 h 15 min"
+              "en": "Driving directions",
+              "fr": "Itinéraire en voiture",
+              "es": "Ruta en coche"
             },
             "body": {
-              "en": "Girona is easily reached via the AP-7 motorway from both Barcelona and France. From Barcelona city centre, allow around 1 h 15 min in light traffic.\n[Plan your drive from your starting point](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
-              "fr": "Girona est facilement accessible par l’autoroute AP-7, depuis Barcelone comme depuis la France. Depuis le centre de Barcelone, comptez environ 1 h 15 lorsque la circulation est fluide.\n[Calculer votre itinéraire depuis votre point de départ](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
-              "es": "Es fácil llegar a Girona por la autopista AP-7, tanto desde Barcelona como desde Francia. Desde el centro de Barcelona, calcula aproximadamente 1 h 15 min con poco tráfico.\n[Calcula la ruta desde tu punto de partida](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)"
+              "en": "Girona is easy to reach by car.\n[Plan your drive from your starting point](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
+              "fr": "Girona est facilement accessible en voiture.\n[Calculer votre itinéraire depuis votre point de départ](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)",
+              "es": "Es fácil llegar a Girona en coche.\n[Calcula la ruta desde tu punto de partida](https://www.google.com/maps/dir/?api=1&destination=Girona%2C%20Spain&travelmode=driving)"
             }
           },
           {
